@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="BACORP SERVICIOS GENERALES S.A.C. (RUC 20608555146) - Soluciones que impulsan tu negocio. Licitaciones públicas, suministro de flotas vehiculares, maquinaria pesada y alquiler de módulos para eventos y Feria KPOP 2F.">
+    <meta name="description" content="BACORP SERVICIOS GENERALES S.A.C. - Soluciones que impulsan tu negocio. Licitaciones públicas, suministro de flotas vehiculares, maquinaria pesada y alquiler de módulos para eventos y Feria KPOP 2F.">
     <title>BACORP SERVICIOS GENERALES S.A.C. | Flotas, Equipamiento y Logística para Eventos</title>
 
     <!-- Tipografías Oficiales del Manual de Identidad Corporativa (TA3): Montserrat (Títulos) y Roboto (Textos) -->
@@ -39,6 +39,8 @@
             --iso-green-bg: #D1FAE5;
             --status-blue: #2563EB;
             --status-error: #DC2626;
+            --whatsapp-green: #25D366;
+            --whatsapp-green-hover: #1EBE5D;
 
             /* Tipografías Oficiales */
             --font-heading: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -156,12 +158,6 @@
             border: 1px solid var(--bacorp-orange-border);
         }
 
-        .tag-dark {
-            background-color: rgba(255, 102, 0, 0.16);
-            color: #FF8533;
-            border: 1px solid rgba(255, 102, 0, 0.4);
-        }
-
         .tag-kpop {
             background-color: var(--kpop-soft);
             color: var(--kpop-accent);
@@ -206,16 +202,6 @@
             background-color: var(--bacorp-orange-hover);
             transform: translateY(-2px);
             box-shadow: var(--shadow-orange);
-        }
-
-        .btn-dark {
-            background-color: var(--bacorp-charcoal);
-            color: var(--bacorp-white);
-        }
-
-        .btn-dark:hover {
-            background-color: var(--bacorp-orange);
-            transform: translateY(-2px);
         }
 
         .btn-outline-light {
@@ -317,7 +303,7 @@
             gap: 1rem;
         }
 
-        /* Logotipo Oficial BACORP Recreación Fiel (Imagen adjunta y Pág. 9-11 TA3) */
+        /* Logotipo Oficial BACORP Recreación Fiel */
         .bacorp-brand-wrap {
             display: flex;
             align-items: center;
@@ -500,7 +486,7 @@
         }
 
         /* ==========================================================================
-           4. HERO SECTION ("BACORP DUAL: DOS MUNDOS, UN CLICK" + ISO 14001/37001)
+           4. HERO SECTION
            ========================================================================== */
         .hero {
             position: relative;
@@ -515,7 +501,6 @@
             overflow: hidden;
         }
 
-        /* Corte diagonal naranja corporativo estilo Catálogo Pág. 12 y 30 TA3 */
         .hero::after {
             content: '';
             position: absolute;
@@ -590,115 +575,8 @@
             margin-bottom: 2.5rem;
         }
 
-        .hero-kpis {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1rem;
-            padding-top: 1.75rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.14);
-        }
-
-        .hero-kpi-item strong {
-            display: block;
-            font-family: var(--font-heading);
-            font-size: 1.35rem;
-            font-weight: 800;
-            color: var(--bacorp-orange);
-        }
-
-        .hero-kpi-item span {
-            font-size: 0.78rem;
-            color: var(--bacorp-gray-light);
-        }
-
-        /* Tarjeta Derecha Hero: Respaldo Certificado (Pág. 4 y Anexo Fig. 1 TA3) */
-        .hero-cert-card {
-            background: var(--bacorp-white);
-            color: var(--bacorp-charcoal);
-            border-radius: var(--radius-xl);
-            padding: 2rem;
-            box-shadow: var(--shadow-lg);
-            border-top: 6px solid var(--bacorp-orange);
-        }
-
-        .cert-card-badge {
-            font-family: var(--font-heading);
-            font-size: 0.72rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--bacorp-orange);
-            margin-bottom: 0.25rem;
-        }
-
-        .hero-cert-card h3 {
-            font-size: 1.35rem;
-            font-weight: 800;
-            margin-bottom: 1.15rem;
-            color: var(--bacorp-charcoal);
-        }
-
-        .cert-boxes-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 0.85rem;
-            margin-bottom: 1.25rem;
-        }
-
-        .cert-iso-box {
-            background-color: var(--bacorp-bg-soft);
-            border: 1.5px solid var(--bacorp-gray-light);
-            border-radius: var(--radius-md);
-            padding: 0.9rem;
-            text-align: center;
-        }
-
-        .cert-iso-icon {
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            background-color: var(--bacorp-orange-soft);
-            color: var(--bacorp-orange);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 0.5rem;
-        }
-
-        .cert-iso-box strong {
-            display: block;
-            font-family: var(--font-heading);
-            font-size: 0.92rem;
-            color: var(--bacorp-charcoal);
-        }
-
-        .cert-iso-box span {
-            font-size: 0.76rem;
-            color: var(--bacorp-gray-dark);
-        }
-
-        .sunat-verified-list {
-            background-color: #F0FDF4;
-            border: 1px solid #BBF7D0;
-            border-radius: var(--radius-md);
-            padding: 0.95rem 1.1rem;
-            margin-bottom: 1.2rem;
-            font-size: 0.82rem;
-        }
-
-        .sunat-verified-list div {
-            display: flex;
-            justify-content: space-between;
-            padding: 0.2rem 0;
-            border-bottom: 1px dashed #DCFCE7;
-        }
-
-        .sunat-verified-list div:last-child {
-            border-bottom: none;
-        }
-
         /* ==========================================================================
-           5. RECURSOS GRÁFICOS DE LA MARCA (PÁG. 10 TA3)
+           5. RECURSOS GRÁFICOS DE LA MARCA
            ========================================================================== */
         .brand-values-strip {
             background-color: var(--bacorp-white);
@@ -746,7 +624,7 @@
         }
 
         /* ==========================================================================
-           6. SECCIÓN NOSOTROS: MISIÓN, VISIÓN, GERENCIA Y ORGANIGRAMA (PÁG. 4-6 TA3)
+           6. SECCIÓN NOSOTROS
            ========================================================================== */
         .about-section {
             background-color: var(--bacorp-bg-soft);
@@ -756,7 +634,7 @@
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 1.75rem;
-            margin-bottom: 4rem;
+            margin-bottom: 2rem;
         }
 
         .mv-card {
@@ -793,117 +671,8 @@
             line-height: 1.65;
         }
 
-        /* Organigrama Oficial BACORP (Pág. 6 TA3) */
-        .org-box {
-            background-color: var(--bacorp-white);
-            border: 1px solid var(--bacorp-gray-light);
-            border-radius: var(--radius-xl);
-            padding: 2.5rem 2rem;
-            box-shadow: var(--shadow-sm);
-        }
-
-        .org-header {
-            text-align: center;
-            margin-bottom: 2rem;
-        }
-
-        .org-top-levels {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 1rem;
-            margin-bottom: 2rem;
-        }
-
-        .org-node-ceo {
-            background-color: var(--bacorp-charcoal);
-            color: var(--bacorp-white);
-            border: 2px solid var(--bacorp-orange);
-            padding: 0.9rem 2rem;
-            border-radius: var(--radius-md);
-            text-align: center;
-            min-width: 290px;
-        }
-
-        .org-node-ceo span {
-            display: block;
-            font-size: 0.72rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--bacorp-orange);
-            font-weight: 700;
-        }
-
-        .org-node-ceo strong {
-            font-family: var(--font-heading);
-            font-size: 1.05rem;
-        }
-
-        .org-node-staff {
-            background-color: var(--bacorp-bg-soft);
-            border: 1.5px dashed var(--bacorp-gray-dark);
-            padding: 0.55rem 1.5rem;
-            border-radius: var(--radius-sm);
-            font-size: 0.84rem;
-            font-weight: 700;
-            color: var(--bacorp-charcoal);
-        }
-
-        .org-departments-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.25rem;
-        }
-
-        .org-dept-col {
-            background-color: var(--bacorp-bg-soft);
-            border: 1px solid var(--bacorp-gray-light);
-            border-radius: var(--radius-md);
-            padding: 1.25rem;
-        }
-
-        .org-dept-title {
-            background-color: var(--bacorp-orange);
-            color: var(--bacorp-white);
-            font-family: var(--font-heading);
-            font-size: 0.85rem;
-            font-weight: 800;
-            text-align: center;
-            padding: 0.6rem;
-            border-radius: var(--radius-sm);
-            margin-bottom: 1rem;
-            text-transform: uppercase;
-        }
-
-        .org-dept-col:nth-child(even) .org-dept-title {
-            background-color: var(--bacorp-charcoal);
-        }
-
-        .org-tasks li {
-            background-color: var(--bacorp-white);
-            border: 1px solid var(--bacorp-gray-light);
-            border-radius: 6px;
-            padding: 0.55rem 0.75rem;
-            font-size: 0.82rem;
-            font-weight: 500;
-            margin-bottom: 0.55rem;
-            display: flex;
-            align-items: center;
-            gap: 0.45rem;
-        }
-
-        .org-tasks li:last-child {
-            margin-bottom: 0;
-        }
-
-        .org-tasks li::before {
-            content: '▸';
-            color: var(--bacorp-orange);
-            font-weight: 800;
-        }
-
         /* ==========================================================================
-           7. UNIDADES DE NEGOCIO: BACORP DUAL | BUSINESS & BACORP DUAL | K-POP
+           7. UNIDADES DE NEGOCIO
            ========================================================================== */
         .division-section {
             padding: 5.5rem 0;
@@ -1047,7 +816,7 @@
         }
 
         /* ==========================================================================
-           8. CATÁLOGO DIGITAL INTERACTIVO Y CARRITO DE COTIZACIÓN (PÁG. 13-14 y 30 TA3)
+           8. CATÁLOGO DIGITAL INTERACTIVO
            ========================================================================== */
         .catalog-section {
             background-color: var(--bacorp-bg-soft);
@@ -1220,19 +989,11 @@
         }
 
         /* ==========================================================================
-           9. DESEMPEÑO REAL DE VENTAS 2025 VS 2026 (TABLAS PÁG. 15-17 TA3)
+           9. DESEMPEÑO REAL DE VENTAS 2025 VS 2026
            ========================================================================== */
         .analytics-section {
             background-color: var(--bacorp-navy-dark);
             color: var(--bacorp-white);
-        }
-
-        .analytics-section .section-title {
-            color: var(--bacorp-white);
-        }
-
-        .analytics-section .section-subtitle {
-            color: var(--bacorp-gray-light);
         }
 
         .stats-cards-grid {
@@ -1270,7 +1031,6 @@
             color: var(--bacorp-gray-light);
         }
 
-        /* Gráfico de Barras Comparativo 2025-2026 (Pág. 17 TA3) */
         .chart-card {
             background: rgba(255, 255, 255, 0.04);
             border: 1px solid rgba(255, 255, 255, 0.12);
@@ -1360,7 +1120,7 @@
         }
 
         /* ==========================================================================
-           10. PROCESO DE VENTAS Y FLUJOGRAMA DE 8 ETAPAS (PÁG. 14-15 y 19 TA3)
+           10. PROCESO DE VENTAS EN 8 ETAPAS
            ========================================================================== */
         .process-section {
             background-color: var(--bacorp-white);
@@ -1406,227 +1166,7 @@
         }
 
         /* ==========================================================================
-           11. FORMULARIO OMNICANAL + CARRITO DE COTIZACIÓN + CRM (PÁG. 20, 35, 44 TA3)
-           ========================================================================== */
-        .contact-section {
-            background-color: var(--bacorp-bg-soft);
-            border-top: 1px solid var(--bacorp-gray-light);
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1.35fr;
-            gap: 2.75rem;
-            align-items: start;
-        }
-
-        .contact-sidebar {
-            background-color: var(--bacorp-charcoal);
-            color: var(--bacorp-white);
-            border-radius: var(--radius-xl);
-            padding: 2.4rem;
-            border-bottom: 5px solid var(--bacorp-orange);
-        }
-
-        .contact-sidebar h3 {
-            color: var(--bacorp-white);
-            font-size: 1.5rem;
-            margin-bottom: 0.85rem;
-        }
-
-        .contact-sidebar > p {
-            color: var(--bacorp-gray-light);
-            font-size: 0.92rem;
-            margin-bottom: 1.75rem;
-        }
-
-        .contact-data-list {
-            display: flex;
-            flex-direction: column;
-            gap: 1.25rem;
-            margin-bottom: 2rem;
-        }
-
-        .contact-data-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 0.9rem;
-        }
-
-        .contact-data-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: var(--radius-sm);
-            background-color: rgba(255, 102, 0, 0.2);
-            color: var(--bacorp-orange);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .contact-data-item strong {
-            display: block;
-            font-size: 0.9rem;
-            color: var(--bacorp-white);
-        }
-
-        .contact-data-item span {
-            font-size: 0.84rem;
-            color: var(--bacorp-gray-light);
-        }
-
-        .form-card {
-            background-color: var(--bacorp-white);
-            border: 1px solid var(--bacorp-gray-light);
-            border-radius: var(--radius-xl);
-            padding: 2.4rem;
-            box-shadow: var(--shadow-md);
-        }
-
-        /* Resumen del Carrito de Cotización dentro del Formulario */
-        .quote-cart-box {
-            background-color: var(--bacorp-orange-soft);
-            border: 1.5px solid var(--bacorp-orange-border);
-            border-radius: var(--radius-md);
-            padding: 1rem 1.2rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .quote-cart-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 0.55rem;
-        }
-
-        .quote-cart-header strong {
-            font-family: var(--font-heading);
-            font-size: 0.88rem;
-            color: var(--bacorp-charcoal);
-        }
-
-        .quote-cart-items {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.45rem;
-        }
-
-        .cart-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            background-color: var(--bacorp-white);
-            border: 1px solid var(--bacorp-orange);
-            color: var(--bacorp-charcoal);
-            padding: 0.25rem 0.65rem;
-            border-radius: 999px;
-            font-size: 0.78rem;
-            font-weight: 600;
-        }
-
-        .cart-chip button {
-            color: var(--status-error);
-            font-weight: 800;
-            font-size: 0.9rem;
-            line-height: 1;
-        }
-
-        .form-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.15rem;
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-            gap: 0.35rem;
-        }
-
-        .form-group.full {
-            grid-column: 1 / -1;
-        }
-
-        .form-label {
-            font-family: var(--font-heading);
-            font-size: 0.82rem;
-            font-weight: 700;
-            color: var(--bacorp-charcoal);
-        }
-
-        .form-label span {
-            color: var(--bacorp-orange);
-        }
-
-        .form-control {
-            width: 100%;
-            padding: 0.78rem 0.95rem;
-            border: 1.5px solid var(--bacorp-gray-light);
-            border-radius: var(--radius-sm);
-            background-color: var(--bacorp-white);
-            color: var(--bacorp-charcoal);
-            font-size: 0.9rem;
-            transition: border-color var(--transition);
-        }
-
-        .form-control:focus {
-            border-color: var(--bacorp-orange);
-        }
-
-        .form-control.error {
-            border-color: var(--status-error);
-            background-color: #FEF2F2;
-        }
-
-        .err-msg {
-            display: none;
-            font-size: 0.75rem;
-            color: var(--status-error);
-            font-weight: 500;
-        }
-
-        .form-group.has-error .err-msg {
-            display: block;
-        }
-
-        /* Confirmación Estilo Hoja de Control CRM (Pág. 20 y 35 TA3) */
-        .crm-confirmation {
-            display: none;
-            background-color: #F8FAFC;
-            border: 2px solid var(--iso-green);
-            border-radius: var(--radius-lg);
-            padding: 2rem;
-            text-align: center;
-        }
-
-        .crm-confirmation.active {
-            display: block;
-        }
-
-        .crm-table-preview {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 1.25rem 0;
-            font-size: 0.8rem;
-            text-align: left;
-            background-color: var(--bacorp-white);
-        }
-
-        .crm-table-preview th,
-        .crm-table-preview td {
-            border: 1px solid var(--bacorp-gray-light);
-            padding: 0.55rem 0.75rem;
-        }
-
-        .crm-table-preview th {
-            background-color: var(--bacorp-charcoal);
-            color: var(--bacorp-white);
-            font-family: var(--font-heading);
-        }
-
-        /* ==========================================================================
-           12. FOOTER CORPORATIVO OFICIAL
+           11. FOOTER CORPORATIVO OFICIAL + BOTÓN POLÍTICA DE PRIVACIDAD
            ========================================================================== */
         .footer {
             background-color: var(--bacorp-navy-dark);
@@ -1660,26 +1200,294 @@
             color: var(--bacorp-orange);
         }
 
+        .btn-privacy-footer {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 0.9rem;
+            padding: 0.65rem 1.15rem;
+            background-color: rgba(255, 102, 0, 0.15);
+            color: #FF8533;
+            border: 1.5px solid var(--bacorp-orange);
+            border-radius: var(--radius-sm);
+            font-family: var(--font-heading);
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            transition: all var(--transition);
+        }
+
+        .btn-privacy-footer:hover {
+            background-color: var(--bacorp-orange);
+            color: var(--bacorp-white);
+            transform: translateY(-2px);
+        }
+
         .footer-bottom {
             padding: 1.5rem 0;
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
+            align-items: center;
             gap: 1rem;
             font-size: 0.78rem;
             color: #9CA3AF;
         }
 
+        .footer-privacy-inline {
+            color: #FF8533;
+            font-weight: 700;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .footer-privacy-inline:hover {
+            color: var(--bacorp-white);
+        }
+
+        /* ==========================================================================
+           12. VENTANA MODAL: POLÍTICA DE PRIVACIDAD BACORP (LEY N.° 29733)
+           ========================================================================== */
+        .privacy-modal-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(14, 18, 27, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+            opacity: 0;
+            transition: opacity 0.25s ease;
+        }
+
+        .privacy-modal-overlay.open {
+            display: flex;
+            opacity: 1;
+        }
+
+        .privacy-modal-dialog {
+            background-color: var(--bacorp-white);
+            color: var(--bacorp-charcoal);
+            width: 100%;
+            max-width: 880px;
+            max-height: 88vh;
+            border-radius: var(--radius-xl);
+            border-top: 6px solid var(--bacorp-orange);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            animation: modalSlideIn 0.28s ease;
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                transform: translateY(20px) scale(0.98);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+        }
+
+        .privacy-modal-header {
+            padding: 1.35rem 1.75rem;
+            background-color: var(--bacorp-bg-soft);
+            border-bottom: 1px solid var(--bacorp-gray-light);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .privacy-modal-header-title {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .privacy-modal-header-title span {
+            font-family: var(--font-heading);
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: var(--bacorp-orange);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .privacy-modal-header-title h3 {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--bacorp-charcoal);
+            margin-top: 0.2rem;
+        }
+
+        .privacy-close-btn {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: var(--bacorp-white);
+            border: 1.5px solid var(--bacorp-gray-light);
+            color: var(--bacorp-charcoal);
+            font-size: 1.35rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: all var(--transition);
+        }
+
+        .privacy-close-btn:hover {
+            background-color: var(--bacorp-orange);
+            border-color: var(--bacorp-orange);
+            color: var(--bacorp-white);
+        }
+
+        .privacy-modal-body {
+            padding: 1.85rem 2rem;
+            overflow-y: auto;
+            font-size: 0.92rem;
+            line-height: 1.72;
+            color: var(--bacorp-gray-dark);
+            text-align: justify;
+        }
+
+        .privacy-modal-body p {
+            margin-bottom: 1.1rem;
+        }
+
+        .privacy-modal-body h4 {
+            font-family: var(--font-heading);
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--bacorp-charcoal);
+            background-color: var(--bacorp-orange-soft);
+            border-left: 4px solid var(--bacorp-orange);
+            padding: 0.55rem 0.9rem;
+            margin: 1.5rem 0 0.85rem;
+            text-align: left;
+            text-transform: uppercase;
+        }
+
+        .privacy-modal-body a {
+            color: var(--bacorp-orange);
+            font-weight: 700;
+            text-decoration: underline;
+            word-break: break-all;
+        }
+
+        .privacy-modal-footer {
+            padding: 1.1rem 1.75rem;
+            background-color: var(--bacorp-bg-soft);
+            border-top: 1px solid var(--bacorp-gray-light);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .privacy-modal-footer small {
+            font-size: 0.78rem;
+            color: var(--bacorp-gray-mid);
+        }
+
+        /* ==========================================================================
+           13. BOTÓN FLOTANTE DE WHATSAPP AL LADO DERECHO (+51 937 277 222)
+           ========================================================================== */
+        .whatsapp-float-btn {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            width: 62px;
+            height: 62px;
+            border-radius: 50%;
+            background-color: var(--whatsapp-green);
+            color: var(--bacorp-white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 26px rgba(37, 211, 102, 0.45), 0 4px 12px rgba(0, 0, 0, 0.18);
+            z-index: 1500;
+            transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), background-color var(--transition), box-shadow var(--transition);
+        }
+
+        .whatsapp-float-btn::before {
+            content: '';
+            position: absolute;
+            inset: -5px;
+            border-radius: 50%;
+            border: 2px solid rgba(37, 211, 102, 0.45);
+            animation: waPulse 2.4s infinite;
+            pointer-events: none;
+        }
+
+        .whatsapp-float-btn:hover {
+            background-color: var(--whatsapp-green-hover);
+            transform: translateY(-4px) scale(1.06);
+            box-shadow: 0 14px 32px rgba(37, 211, 102, 0.58), 0 6px 16px rgba(0, 0, 0, 0.22);
+        }
+
+        .whatsapp-float-btn svg {
+            width: 34px;
+            height: 34px;
+            fill: var(--bacorp-white);
+            position: relative;
+            z-index: 1;
+        }
+
+        .whatsapp-tooltip {
+            position: fixed;
+            right: 96px;
+            bottom: 36px;
+            background-color: var(--bacorp-charcoal);
+            color: var(--bacorp-white);
+            font-family: var(--font-heading);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.45rem 0.85rem;
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-md);
+            white-space: nowrap;
+            z-index: 1499;
+            opacity: 0;
+            transform: translateX(8px);
+            pointer-events: none;
+            transition: opacity 0.22s ease, transform 0.22s ease;
+        }
+
+        .whatsapp-float-btn:hover + .whatsapp-tooltip {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        @keyframes waPulse {
+            0% {
+                transform: scale(0.96);
+                opacity: 0.75;
+            }
+            70% {
+                transform: scale(1.18);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1.18);
+                opacity: 0;
+            }
+        }
+
         /* RESPONSIVE DESIGN */
         @media (max-width: 1100px) {
-            .hero-grid,
-            .contact-grid {
+            .hero-grid {
                 grid-template-columns: 1fr;
             }
             .grid-4-cols,
             .catalog-grid,
             .stats-cards-grid,
-            .org-departments-grid,
             .process-steps-grid,
             .values-strip-grid {
                 grid-template-columns: repeat(2, 1fr);
@@ -1736,15 +1544,27 @@
             .grid-4-cols,
             .catalog-grid,
             .stats-cards-grid,
-            .org-departments-grid,
             .process-steps-grid,
-            .values-strip-grid,
-            .form-grid,
-            .hero-kpis,
-            .cert-boxes-grid {
+            .values-strip-grid {
                 grid-template-columns: 1fr;
             }
             .topbar {
+                display: none;
+            }
+            .privacy-modal-body {
+                padding: 1.25rem;
+            }
+            .whatsapp-float-btn {
+                right: 16px;
+                bottom: 16px;
+                width: 56px;
+                height: 56px;
+            }
+            .whatsapp-float-btn svg {
+                width: 30px;
+                height: 30px;
+            }
+            .whatsapp-tooltip {
                 display: none;
             }
         }
@@ -1752,15 +1572,9 @@
 </head>
 <body>
 
-    <!-- ==========================================================================
-         1. TOPBAR INSTITUCIONAL CON DATOS REALES (RUC 20608555146 - SANTA ANITA)
-         ========================================================================== -->
     <div class="topbar">
         <div class="container topbar-content">
             <div class="topbar-left">
-                <span class="topbar-item">
-                    <strong>RUC:</strong> 20608555146 (ACTIVO / HABIDO)
-                </span>
                 <span class="topbar-item">
                     <span class="topbar-badge">PROVEEDOR DEL ESTADO</span> RNP • SEACE • PLADICOP
                 </span>
@@ -1772,9 +1586,9 @@
                 <span class="topbar-item">
                     <strong>Certificaciones:</strong> ISO 14001 (Ambiental) &amp; ISO 37001 (Antisoborno)
                 </span>
-                <a href="#contacto" class="topbar-item" style="color: #FF8533; font-weight: 700;">
-                    @bacorp_Oficial
-                </a>
+                <button type="button" class="topbar-item open-privacy-modal" style="color: #FF8533; font-weight: 700; text-decoration: underline;">
+                    Política de Privacidad
+                </button>
             </div>
         </div>
     </div>
@@ -1784,7 +1598,6 @@
          ========================================================================== -->
     <header class="navbar" id="navbar">
         <div class="container navbar-container">
-            <!-- Recreación SVG Exacta del Logo Oficial BACORP adjunto por el usuario -->
             <a href="#inicio" class="bacorp-brand-wrap" aria-label="BACORP Servicios Generales S.A.C.">
                 <div class="bacorp-logo-box">
                     <div class="bacorp-wordmark">
@@ -1793,7 +1606,6 @@
                     </div>
                     <!-- Isotipo Oficial: Engranaje Gris Oscuro + Brújula Bicolor (Gris/Naranja #FF6600) -->
                     <svg class="bacorp-gear-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isotipo Engranaje y Brújula BACORP">
-                        <!-- Dientes del engranaje (8 dientes industriales) -->
                         <g fill="#4D4D4D">
                             <rect x="42" y="4" width="16" height="92" rx="3"/>
                             <rect x="4" y="42" width="92" height="16" rx="3"/>
@@ -1801,15 +1613,12 @@
                             <rect x="42" y="4" width="16" height="92" rx="3" transform="rotate(-45 50 50)"/>
                             <circle cx="50" cy="50" r="38"/>
                         </g>
-                        <!-- Círculo blanco interno y anillo de brújula -->
                         <circle cx="50" cy="50" r="27" fill="#FFFFFF"/>
                         <circle cx="50" cy="50" r="22" stroke="#4D4D4D" stroke-width="2.5" fill="#FFFFFF"/>
-                        <!-- Marcas cardinales de la brújula -->
                         <line x1="50" y1="28" x2="50" y2="33" stroke="#4D4D4D" stroke-width="2.5"/>
                         <line x1="50" y1="67" x2="50" y2="72" stroke="#4D4D4D" stroke-width="2.5"/>
                         <line x1="28" y1="50" x2="33" y2="50" stroke="#4D4D4D" stroke-width="2.5"/>
                         <line x1="67" y1="50" x2="72" y2="50" stroke="#4D4D4D" stroke-width="2.5"/>
-                        <!-- Aguja de la brújula diagonal: Noreste (Gris Oscuro) y Suroeste (Naranja #FF6600) -->
                         <polygon points="72,24 55,54 45,44" fill="#333333"/>
                         <polygon points="28,76 45,44 55,54" fill="#FF6600"/>
                         <circle cx="50" cy="50" r="4" fill="#FFFFFF" stroke="#333333" stroke-width="2"/>
@@ -1839,7 +1648,7 @@
                     <li><a href="#resultados" class="nav-link">Resultados 2026</a></li>
                 </ul>
                 <div class="nav-actions">
-                    <a href="#contacto" class="cart-trigger-btn" title="Ver ítems en tu Carrito de Cotización">
+                    <a href="#catalogo" class="cart-trigger-btn" title="Ver ítems en tu Carrito de Cotización">
                         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                             <circle cx="9" cy="21" r="1"></circle>
                             <circle cx="20" cy="21" r="1"></circle>
@@ -1848,7 +1657,7 @@
                         <span>Cotizador</span>
                         <span class="cart-count-badge" id="nav-cart-count">0</span>
                     </a>
-                    <a href="#contacto" class="btn btn-orange" style="padding: 0.65rem 1.15rem; font-size: 0.82rem;">
+                    <a href="#catalogo" class="btn btn-orange" style="padding: 0.65rem 1.15rem; font-size: 0.82rem;">
                         Solicitar Cotización
                     </a>
                 </div>
@@ -1858,12 +1667,11 @@
 
     <main>
         <!-- ==========================================================================
-             3. HERO SECTION ("BACORP DUAL: DOS MUNDOS, UN CLICK")
+             3. HERO SECTION
              ========================================================================== -->
         <section class="hero" id="inicio">
             <div class="container">
                 <div class="hero-grid">
-                    <!-- Columna Izquierda -->
                     <div>
                         <div class="hero-campaign-pill">
                             <span>⚡ CAMPAÑA OFICIAL BACORP DUAL: "DOS MUNDOS, UN CLICK"</span>
@@ -1886,73 +1694,13 @@
                                 <span>BACORP DUAL | K-POP (Módulos)</span>
                             </a>
                         </div>
-
-                        <!-- Indicadores Reales de la TA3 -->
-                        <div class="hero-kpis">
-                            <div class="hero-kpi-item">
-                                <strong>S/ 1.09M</strong>
-                                <span>Ventas Ene-Set 2026 (+58.1%)</span>
-                            </div>
-                            <div class="hero-kpi-item">
-                                <strong>+61.11%</strong>
-                                <span>Crecimiento en Licitaciones</span>
-                            </div>
-                            <div class="hero-kpi-item">
-                                <strong>ISO Dual</strong>
-                                <span>14001 Ambiental &amp; 37001</span>
-                            </div>
-                            <div class="hero-kpi-item">
-                                <strong>100%</strong>
-                                <span>Cumplimiento SEACE / RNP</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Columna Derecha: Ficha de Respaldo Certificado e Identidad Legal -->
-                    <div class="hero-cert-card">
-                        <div class="cert-card-badge">RESPALDO CERTIFICADO E INSTITUCIONAL</div>
-                        <h3>Doble Certificación ISO &amp; Proveedor Validado</h3>
-
-                        <div class="cert-boxes-grid">
-                            <div class="cert-iso-box">
-                                <div class="cert-iso-icon">
-                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                                    </svg>
-                                </div>
-                                <strong>ISO 37001</strong>
-                                <span>Sistema de Gestión Antisoborno</span>
-                            </div>
-                            <div class="cert-iso-box">
-                                <div class="cert-iso-icon">
-                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                                        <path d="M2 22c1.25-1.25 2.5-2.5 3.5-2.5 1.5 0 2 1.5 3.5 1.5s2-1.5 3.5-1.5 2 1.5 3.5 1.5 2.25-1.25 3.5-2.5"></path>
-                                        <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z"></path>
-                                    </svg>
-                                </div>
-                                <strong>ISO 14001</strong>
-                                <span>Sistema de Gestión Ambiental</span>
-                            </div>
-                        </div>
-
-                        <div class="sunat-verified-list">
-                            <div><span>Razón Social:</span> <strong>BACORP SERVICIOS GENERALES S.A.C.</strong></div>
-                            <div><span>Número de RUC:</span> <strong>20608555146 (Activo / Habido)</strong></div>
-                            <div><span>Gerente General:</span> <strong>Bill Ángel Achahui Cortés</strong></div>
-                            <div><span>CIIU Principal:</span> <strong>4659 - Maquinaria, Equipo y Vehículos</strong></div>
-                            <div><span>Sede Operativa:</span> <strong>Santa Anita, Lima (Despacho Nacional)</strong></div>
-                        </div>
-
-                        <a href="#catalogo" class="btn btn-dark" style="width: 100%; padding: 0.78rem;">
-                            Explorar Catálogo Digital 2026 ↗
-                        </a>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- ==========================================================================
-             4. LOS 4 RECURSOS GRÁFICOS OFICIALES DEL MANUAL DE MARCA (PÁG. 10 TA3)
+             4. LOS 4 RECURSOS GRÁFICOS OFICIALES DEL MANUAL DE MARCA
              ========================================================================== -->
         <section class="brand-values-strip" aria-label="Valores y recursos gráficos de BACORP">
             <div class="container">
@@ -2015,19 +1763,18 @@
         </section>
 
         <!-- ==========================================================================
-             5. SECCIÓN NOSOTROS: MISIÓN, VISIÓN Y ORGANIGRAMA OFICIAL (PÁG. 4-6 TA3)
+             5. SECCIÓN NOSOTROS
              ========================================================================== -->
         <section class="section-padding about-section" id="nosotros">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag tag-orange">01 • Nuestra Empresa (RUC 20608555146)</span>
+                    <span class="section-tag tag-orange">01 • Nuestra Empresa</span>
                     <h2 class="section-title">¿Quiénes Somos en BACORP?</h2>
                     <p class="section-subtitle">
                         Liderada por su Gerente General <strong>Bill Ángel Achahui Cortés</strong>, BACORP SERVICIOS GENERALES S.A.C. opera desde Santa Anita (Lima) brindando soluciones logísticas integrales con 5 prácticas de responsabilidad social, gestión ambiental (ISO 14001) y prevención del soborno (ISO 37001).
                     </p>
                 </div>
 
-                <!-- Tarjetas de Misión, Visión y Liderazgo -->
                 <div class="mv-grid">
                     <article class="mv-card">
                         <h3>🎯 Nuestra Misión</h3>
@@ -2050,75 +1797,11 @@
                         </p>
                     </article>
                 </div>
-
-                <!-- Organigrama Estructural de BACORP (Pág. 6 TA3) -->
-                <div class="org-box">
-                    <div class="org-header">
-                        <span class="section-tag tag-orange">Estructura Organizacional</span>
-                        <h3>Organigrama Operativo de BACORP SERVICIOS GENERALES S.A.C.</h3>
-                    </div>
-
-                    <div class="org-top-levels">
-                        <div class="org-node-ceo">
-                            <span>Gerencia General / Representante Legal</span>
-                            <strong>Bill Ángel Achahui Cortés</strong>
-                        </div>
-                        <div class="org-node-staff">
-                            ⚖️ Asesoría Externa (Soporte Legal y Contable Tributario)
-                        </div>
-                    </div>
-
-                    <div class="org-departments-grid">
-                        <!-- Área Comercial -->
-                        <div class="org-dept-col">
-                            <div class="org-dept-title">1. Área Comercial</div>
-                            <ul class="org-tasks">
-                                <li>Búsqueda de licitaciones SEACE / PLADICOP</li>
-                                <li>Revisión de TDR y bases integradas</li>
-                                <li>Elaboración de propuestas técnicas y económicas</li>
-                                <li>Relación con entidades y expositores K-POP</li>
-                            </ul>
-                        </div>
-
-                        <!-- Logística -->
-                        <div class="org-dept-col">
-                            <div class="org-dept-title">2. Logística</div>
-                            <ul class="org-tasks">
-                                <li>Gestión y homologación de proveedores</li>
-                                <li>Cotizaciones y órdenes de compra</li>
-                                <li>Importación directa y transporte</li>
-                                <li>Almacén (Santa Anita) y distribución nacional</li>
-                            </ul>
-                        </div>
-
-                        <!-- Administración y Finanzas -->
-                        <div class="org-dept-col">
-                            <div class="org-dept-title">3. Administración y Finanzas</div>
-                            <ul class="org-tasks">
-                                <li>Evaluación económica y control de márgenes</li>
-                                <li>Pagos, facturación electrónica y cobranza</li>
-                                <li>Capital de trabajo y gestión de factoring</li>
-                                <li>Certificaciones ISO 14001 / 37001 y cumplimiento</li>
-                            </ul>
-                        </div>
-
-                        <!-- Operaciones -->
-                        <div class="org-dept-col">
-                            <div class="org-dept-title">4. Operaciones</div>
-                            <ul class="org-tasks">
-                                <li>Ejecución de contratos y montaje de módulos</li>
-                                <li>Seguimiento de la ejecución en campo</li>
-                                <li>Acta de entrega y conformidad del cliente</li>
-                                <li>Seguimiento postventa y satisfacción</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
         <!-- ==========================================================================
-             6. LÍNEA 1: BACORP DUAL | BUSINESS (FLOTAS, MAQUINARIA Y LICITACIONES)
+             6. LÍNEA 1: BACORP DUAL | BUSINESS
              ========================================================================== -->
         <section class="division-section division-business" id="linea-business">
             <div class="container">
@@ -2215,7 +1898,7 @@
         </section>
 
         <!-- ==========================================================================
-             7. LÍNEA 2: BACORP DUAL | K-POP & EVENTOS (MÓDULOS FERIA KPOP 2F - PÁG. 30 TA3)
+             7. LÍNEA 2: BACORP DUAL | K-POP & EVENTOS
              ========================================================================== -->
         <section class="division-section division-kpop" id="linea-kpop">
             <div class="container">
@@ -2233,7 +1916,6 @@
                     </div>
                 </div>
 
-                <!-- 3 Modelos Oficiales del Catálogo de la TA3 (Página 30) -->
                 <div class="grid-3-cols">
                     <article class="unit-card kpop-card">
                         <div>
@@ -2296,7 +1978,7 @@
         </section>
 
         <!-- ==========================================================================
-             8. CATÁLOGO DIGITAL INTERACTIVO CON "CARRITO DE COTIZACIÓN" (PÁG. 13-14 y 30)
+             8. CATÁLOGO DIGITAL INTERACTIVO
              ========================================================================== -->
         <section class="section-padding catalog-section" id="catalogo">
             <div class="container">
@@ -2308,7 +1990,6 @@
                     </p>
                 </div>
 
-                <!-- Pestañas de Filtro -->
                 <div class="catalog-tabs" role="tablist">
                     <button type="button" class="tab-btn active" data-filter="todos">
                         <span>Todo el Catálogo BACORP</span>
@@ -2324,9 +2005,7 @@
                     </button>
                 </div>
 
-                <!-- Grid de 8 Productos Oficiales del Catálogo TA3 Pág. 30 -->
                 <div class="catalog-grid" id="catalog-grid">
-                    <!-- 1. Toyota Hilux 4x4 (Ficha exacta Pág. 30 TA3) -->
                     <article class="catalog-card" data-category="business">
                         <div class="catalog-img-box">
                             <img src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=800&q=80" alt="Toyota Hilux 4x4 Camioneta de trabajo">
@@ -2347,7 +2026,6 @@
                         </div>
                     </article>
 
-                    <!-- 2. Camiones de Carga y Distribución -->
                     <article class="catalog-card" data-category="business">
                         <div class="catalog-img-box">
                             <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" alt="Camiones de Carga y Distribución BACORP">
@@ -2368,7 +2046,6 @@
                         </div>
                     </article>
 
-                    <!-- 3. Maquinaria Pesada (Excavadoras, Retroexcavadoras, Cargadores) -->
                     <article class="catalog-card" data-category="business">
                         <div class="catalog-img-box">
                             <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80" alt="Maquinaria Pesada Excavadoras y Retroexcavadoras">
@@ -2389,7 +2066,6 @@
                         </div>
                     </article>
 
-                    <!-- 4. UTVs Todo Terreno y Tricimotos Eléctricas -->
                     <article class="catalog-card" data-category="business">
                         <div class="catalog-img-box">
                             <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="UTV Todo Terreno y Movilidad Menor">
@@ -2410,7 +2086,6 @@
                         </div>
                     </article>
 
-                    <!-- 5. Equipos Especializados (Hidrolavadoras, Generadores, Limpieza) -->
                     <article class="catalog-card" data-category="business">
                         <div class="catalog-img-box">
                             <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80" alt="Equipos Especializados Generadores e Hidrolavadoras">
@@ -2431,7 +2106,6 @@
                         </div>
                     </article>
 
-                    <!-- 6. Módulo Básico K-POP (6m x 3m x 3m) -->
                     <article class="catalog-card" data-category="kpop">
                         <div class="catalog-img-box">
                             <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Módulo Básico K-POP 6x3x3m">
@@ -2452,7 +2126,6 @@
                         </div>
                     </article>
 
-                    <!-- 7. Módulo Premium K-POP (8m x 4m x 3.5m) -->
                     <article class="catalog-card" data-category="kpop">
                         <div class="catalog-img-box">
                             <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="Módulo Premium K-POP 8x4x3.5m">
@@ -2473,7 +2146,6 @@
                         </div>
                     </article>
 
-                    <!-- 8. Módulo Personalizado K-POP y Eventos -->
                     <article class="catalog-card" data-category="kpop">
                         <div class="catalog-img-box">
                             <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="Módulo Personalizado Eventos y Ferias">
@@ -2498,19 +2170,10 @@
         </section>
 
         <!-- ==========================================================================
-             9. RESULTADOS COMERCIALES REALES 2025 VS 2026 (PÁG. 15-17 TA3)
+             9. RESULTADOS COMERCIALES REALES 2025 VS 2026
              ========================================================================== -->
         <section class="section-padding analytics-section" id="resultados">
             <div class="container">
-                <div class="section-header">
-                    <span class="section-tag tag-dark">Transparencia y Crecimiento Sostenido</span>
-                    <h2 class="section-title">Evolución Comercial BACORP (2025 – 2026)</h2>
-                    <p class="section-subtitle">
-                        En el periodo de enero a setiembre de 2026, BACORP alcanzó ventas totales por <strong>S/ 1,094,628</strong>, logrando un incremento de <strong>S/ 402,398 (+58.13%)</strong> respecto al mismo periodo de 2025.
-                    </p>
-                </div>
-
-                <!-- 4 Tarjetas de Indicadores Exactos -->
                 <div class="stats-cards-grid">
                     <div class="stat-box">
                         <strong>S/ 1,094,628</strong>
@@ -2534,7 +2197,6 @@
                     </div>
                 </div>
 
-                <!-- Gráfico Comparativo Enero - Setiembre 2025 vs 2026 (Pág. 16-17 TA3) -->
                 <div class="chart-card">
                     <div class="chart-header">
                         <div>
@@ -2548,7 +2210,6 @@
                     </div>
 
                     <div class="bars-grid">
-                        <!-- Enero -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 12%;" title="Ene 2025: S/ 9,170"></div>
@@ -2557,7 +2218,6 @@
                             <span class="month-label">Enero</span>
                             <span class="month-service-tag">KPOP 2F</span>
                         </div>
-                        <!-- Febrero -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 8%;" title="Feb 2025: S/ 4,589"></div>
@@ -2566,7 +2226,6 @@
                             <span class="month-label">Febrero</span>
                             <span class="month-service-tag">KPOP 2F</span>
                         </div>
-                        <!-- Marzo -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 2%;" title="Mar 2025: S/ 0"></div>
@@ -2575,7 +2234,6 @@
                             <span class="month-label">Marzo</span>
                             <span class="month-service-tag">KPOP 2F</span>
                         </div>
-                        <!-- Abril -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 10%;" title="Abr 2025: S/ 7,871"></div>
@@ -2584,7 +2242,6 @@
                             <span class="month-label">Abril</span>
                             <span class="month-service-tag">KPOP 2F</span>
                         </div>
-                        <!-- Mayo -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 68%;" title="May 2025: S/ 156,872"></div>
@@ -2593,7 +2250,6 @@
                             <span class="month-label">Mayo</span>
                             <span class="month-service-tag">Licitaciones</span>
                         </div>
-                        <!-- Junio -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 77%;" title="Jun 2025: S/ 178,012"></div>
@@ -2602,7 +2258,6 @@
                             <span class="month-label">Junio</span>
                             <span class="month-service-tag">Licitaciones</span>
                         </div>
-                        <!-- Julio -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 73%;" title="Jul 2025: S/ 167,190"></div>
@@ -2611,7 +2266,6 @@
                             <span class="month-label">Julio</span>
                             <span class="month-service-tag">Licitaciones</span>
                         </div>
-                        <!-- Agosto -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 74%;" title="Ago 2025: S/ 168,526"></div>
@@ -2620,7 +2274,6 @@
                             <span class="month-label">Agosto</span>
                             <span class="month-service-tag">Licitaciones</span>
                         </div>
-                        <!-- Setiembre -->
                         <div class="month-col">
                             <div class="bar-pair">
                                 <div class="bar-2025" style="height: 2%;" title="Set 2025: S/ 0"></div>
@@ -2635,7 +2288,7 @@
         </section>
 
         <!-- ==========================================================================
-             10. FLUJOGRAMA Y PROCESO DE VENTAS EN 8 ETAPAS (PÁG. 14-15 y 19 TA3)
+             10. PROCESO DE VENTAS EN 8 ETAPAS
              ========================================================================== -->
         <section class="section-padding process-section">
             <div class="container">
@@ -2656,7 +2309,6 @@
                     </button>
                 </div>
 
-                <!-- 8 Pasos Licitaciones -->
                 <div class="process-steps-grid" id="steps-licitacion">
                     <div class="step-card"><div class="step-num">1</div><h4>Prospección de Oportunidades</h4><p>Búsqueda diaria de procedimientos de selección en SEACE / PLADICOP y clientes privados.</p></div>
                     <div class="step-card"><div class="step-num">2</div><h4>Evaluación de las Bases</h4><p>Revisión técnica exhaustiva de TDR, especificaciones técnicas y requisitos de calificación.</p></div>
@@ -2668,7 +2320,6 @@
                     <div class="step-card"><div class="step-num">8</div><h4>Ejecución, Conformidad y Postventa</h4><p>Entrega de unidades, acta de conformidad y encuesta de satisfacción postventa.</p></div>
                 </div>
 
-                <!-- 8 Pasos Alquiler Módulos K-POP (Oculto por defecto) -->
                 <div class="process-steps-grid" id="steps-kpop" style="display: none;">
                     <div class="step-card"><div class="step-num">1</div><h4>Captación de Expositores</h4><p>Difusión visual en Instagram (@bacorp_Oficial), web y contacto directo para la Feria KPOP 2F.</p></div>
                     <div class="step-card"><div class="step-num">2</div><h4>Contacto y Calificación</h4><p>Atención vía WhatsApp Business identificando el tipo de módulo requerido.</p></div>
@@ -2681,187 +2332,12 @@
                 </div>
             </div>
         </section>
-
-        <!-- ==========================================================================
-             11. FORMULARIO DE REGISTRO Y COTIZACIÓN OMNICANAL + CRM (PÁG. 20, 35, 44 TA3)
-             ========================================================================== -->
-        <section class="section-padding contact-section" id="contacto">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag tag-orange">Registro Gratuito &amp; Estrategia Omnicanal CRM</span>
-                    <h2 class="section-title">Solicita tu Cotización sin Compromiso</h2>
-                    <p class="section-subtitle">
-                        Completa tus datos para recibir una propuesta personalizada de <strong>BACORP DUAL | BUSINESS</strong> o <strong>BACORP DUAL | K-POP</strong>. Tu consulta quedará registrada en nuestro sistema de seguimiento comercial con respuesta en menos de 18 horas.
-                    </p>
-                </div>
-
-                <div class="contact-grid">
-                    <!-- Panel Izquierdo: Datos Oficiales de BACORP -->
-                    <aside class="contact-sidebar">
-                        <h3>BACORP SERVICIOS GENERALES S.A.C.</h3>
-                        <p>Canales oficiales de atención para entidades del Estado (OEC), empresas privadas y expositores de ferias.</p>
-
-                        <div class="contact-data-list">
-                            <div class="contact-data-item">
-                                <div class="contact-data-icon">🏛️</div>
-                                <div>
-                                    <strong>RUC &amp; Representante Legal</strong>
-                                    <span>RUC: 20608555146 (Sociedad Anónima Cerrada)<br>Gerente General: Bill Ángel Achahui Cortés</span>
-                                </div>
-                            </div>
-
-                            <div class="contact-data-item">
-                                <div class="contact-data-icon">📍</div>
-                                <div>
-                                    <strong>Domicilio Fiscal (SUNAT)</strong>
-                                    <span>Cal. César Vallejo Nro. 474 Coo. La Universal 2da Etapa (Mz. N2 Lt. 12), Santa Anita, Lima - Perú</span>
-                                </div>
-                            </div>
-
-                            <div class="contact-data-item">
-                                <div class="contact-data-icon">📞</div>
-                                <div>
-                                    <strong>WhatsApp Business &amp; Teléfono</strong>
-                                    <span>+51 987 654 321 / Atención Lunes a Viernes 8:30 - 18:00</span>
-                                </div>
-                            </div>
-
-                            <div class="contact-data-item">
-                                <div class="contact-data-icon">✉️</div>
-                                <div>
-                                    <strong>Correo Corporativo &amp; Instagram</strong>
-                                    <span>ventas@bacorp.com.pe | contacto@bacorp.pe<br>Instagram: @bacorp_Oficial</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div style="background: rgba(255,255,255,0.06); padding: 1rem; border-radius: 8px; border-left: 3px solid var(--bacorp-orange); font-size: 0.82rem;">
-                            <strong>Nota para Contrataciones del Estado:</strong>
-                            En procedimientos públicos, las cotizaciones tienen carácter informativo para indagación de mercado; la participación oficial se realiza a través de SEACE / PLADICOP.
-                        </div>
-                    </aside>
-
-                    <!-- Panel Derecho: Formulario Conectado al Carrito y al CRM -->
-                    <div class="form-card">
-                        <!-- Caja del Carrito de Cotización -->
-                        <div class="quote-cart-box">
-                            <div class="quote-cart-header">
-                                <strong>🛒 Carrito de Cotización B2B/B2G (<span id="form-cart-count">0</span> ítems seleccionados)</strong>
-                                <button type="button" id="clear-cart-btn" style="font-size: 0.76rem; color: var(--bacorp-orange); font-weight: 700;">Vaciar selección</button>
-                            </div>
-                            <div class="quote-cart-items" id="quote-cart-items">
-                                <span style="font-size: 0.8rem; color: var(--bacorp-gray-mid);">Aún no has añadido vehículos o módulos desde el catálogo. Puedes agregarlos arriba o describir tu necesidad abajo.</span>
-                            </div>
-                        </div>
-
-                        <form id="bacorp-crm-form" novalidate>
-                            <div class="form-grid">
-                                <div class="form-group full" id="grp-linea">
-                                    <label for="linea" class="form-label">Línea de Negocio de Interés <span>*</span></label>
-                                    <select id="linea" class="form-control" required>
-                                        <option value="">-- Seleccione la línea de negocio BACORP DUAL --</option>
-                                        <option value="Vehículos y equipos (BACORP BUSINESS)">BACORP DUAL | BUSINESS — Licitaciones, Flotas Vehiculares y Equipos</option>
-                                        <option value="Módulos K-POP (Feria KPOP 2F / Eventos)">BACORP DUAL | K-POP — Alquiler de Módulos para Eventos y Feria 2F</option>
-                                    </select>
-                                    <span class="err-msg">Seleccione la línea de negocio de interés.</span>
-                                </div>
-
-                                <div class="form-group" id="grp-cliente">
-                                    <label for="cliente" class="form-label">Entidad Pública / Empresa / Expositor <span>*</span></label>
-                                    <input type="text" id="cliente" class="form-control" placeholder="Ej. Municipalidad / Empresa S.A.C. / Marca" required>
-                                    <span class="err-msg">Ingrese el nombre de su entidad, empresa o marca.</span>
-                                </div>
-
-                                <div class="form-group" id="grp-ruc">
-                                    <label for="ruc" class="form-label">RUC (11 dígitos) o DNI (8 dígitos) <span>*</span></label>
-                                    <input type="text" id="ruc" class="form-control" placeholder="Ej. 20608555146" maxlength="11" required>
-                                    <span class="err-msg">Ingrese un RUC (11 dígitos) o DNI (8 dígitos) válido.</span>
-                                </div>
-
-                                <div class="form-group" id="grp-email">
-                                    <label for="email" class="form-label">Correo Electrónico <span>*</span></label>
-                                    <input type="email" id="email" class="form-control" placeholder="logistica@entidad.gob.pe" required>
-                                    <span class="err-msg">Ingrese un correo electrónico válido.</span>
-                                </div>
-
-                                <div class="form-group" id="grp-telefono">
-                                    <label for="telefono" class="form-label">Teléfono / WhatsApp <span>*</span></label>
-                                    <input type="tel" id="telefono" class="form-control" placeholder="+51 987 654 321" required>
-                                    <span class="err-msg">Ingrese un número de teléfono o WhatsApp válido.</span>
-                                </div>
-
-                                <div class="form-group full">
-                                    <label for="canal" class="form-label">Canal de Origen (Registro de Marketing TA3)</label>
-                                    <select id="canal" class="form-control">
-                                        <option value="Página web">Página Web Corporativa (BACORP DUAL)</option>
-                                        <option value="Instagram (@bacorp_Oficial)">Instagram (@bacorp_Oficial)</option>
-                                        <option value="WhatsApp Business">WhatsApp Business</option>
-                                        <option value="SEACE / PLADICOP">Convocatoria SEACE / PLADICOP</option>
-                                        <option value="Recomendación">Recomendación Directa</option>
-                                    </select>
-                                </div>
-
-                                <div class="form-group full" id="grp-detalle">
-                                    <label for="detalle" class="form-label">Descripción del Requerimiento / Especificaciones <span>*</span></label>
-                                    <textarea id="detalle" rows="3" class="form-control" placeholder="Detalle la cantidad de camionetas/maquinaria o el modelo de módulo K-POP (Básico, Premium o Personalizado), fechas y lugar..." required></textarea>
-                                    <span class="err-msg">Describa brevemente su requerimiento (mínimo 10 caracteres).</span>
-                                </div>
-
-                                <div class="form-group full" id="grp-consent">
-                                    <label style="display: flex; align-items: flex-start; gap: 0.55rem; font-size: 0.8rem; cursor: pointer;">
-                                        <input type="checkbox" id="consent" style="margin-top: 3px;" required>
-                                        <span>Autorizo el tratamiento de mis datos personales por parte de <strong>BACORP SERVICIOS GENERALES S.A.C.</strong> para la gestión de esta cotización y seguimiento comercial en su sistema CRM, conforme a la Ley de Protección de Datos Personales.</span>
-                                    </label>
-                                    <span class="err-msg">Debe aceptar el consentimiento de datos personales para continuar.</span>
-                                </div>
-
-                                <div class="form-group full">
-                                    <button type="submit" class="btn btn-orange" style="width: 100%; padding: 1rem; font-size: 0.95rem;">
-                                        Enviar Solicitud y Registrar en Control Comercial BACORP
-                                    </button>
-                                </div>
-                            </div>
-                        </form>
-
-                        <!-- Confirmación Visual con Estructura de Tabla CRM de la TA3 (Pág. 20 y 35) -->
-                        <div class="crm-confirmation" id="crm-confirmation">
-                            <h4 style="color: var(--iso-green); font-size: 1.3rem; margin-bottom: 0.35rem;">✔ Oportunidad Comercial Registrada en el CRM de BACORP</h4>
-                            <p style="font-size: 0.88rem;">Tu solicitud ha sido ingresada automáticamente en la Matriz de Seguimiento Comercial con etiqueta de WhatsApp Business <strong>"Consulta nueva / Cotización solicitada"</strong>.</p>
-
-                            <div style="overflow-x: auto;">
-                                <table class="crm-table-preview">
-                                    <thead>
-                                        <tr>
-                                            <th>Código</th>
-                                            <th>Fecha</th>
-                                            <th>Cliente Potencial</th>
-                                            <th>Servicio de Interés</th>
-                                            <th>Canal</th>
-                                            <th>Estado</th>
-                                            <th>Próxima Acción</th>
-                                            <th>Responsable</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody id="crm-row-preview">
-                                        <!-- Fila generada dinámicamente -->
-                                    </tbody>
-                                </table>
-                            </div>
-
-                            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1rem;">
-                                <button type="button" class="btn btn-dark" id="new-quote-btn">Registrar otra consulta</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
 
     <!-- ==========================================================================
-         12. FOOTER CORPORATIVO OFICIAL DE BACORP SERVICIOS GENERALES S.A.C.
+         11. FOOTER CORPORATIVO OFICIAL DE BACORP SERVICIOS GENERALES S.A.C.
          ========================================================================== -->
-    <footer class="footer">
+    <footer class="footer" id="contacto">
         <div class="container">
             <div class="footer-grid">
                 <div>
@@ -2875,8 +2351,15 @@
                         "Soluciones que impulsan tu negocio". Empresa peruana proveedora del Estado y corporaciones privadas en suministro de flotas vehiculares, maquinaria pesada y módulos para eventos.
                     </p>
                     <p style="font-size: 0.8rem; color: #FFF;">
-                        <strong>RUC:</strong> 20608555146 | <strong>ISO 14001 &amp; ISO 37001</strong>
+                        <strong>RUC 20608555146 • ISO 14001 &amp; ISO 37001</strong>
                     </p>
+                    <!-- Botón Destacado de Política de Privacidad -->
+                    <button type="button" class="btn-privacy-footer open-privacy-modal" id="btn-politica-privacidad">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <span>POLÍTICA DE PRIVACIDAD</span>
+                    </button>
                 </div>
 
                 <div class="footer-col">
@@ -2893,10 +2376,10 @@
                 <div class="footer-col">
                     <h4>Enlaces Institucionales</h4>
                     <ul class="footer-links">
-                        <li><a href="#nosotros">Misión, Visión y Organigrama</a></li>
+                        <li><a href="#nosotros">Misión, Visión y Valores</a></li>
                         <li><a href="#catalogo">Catálogo Digital de Servicios</a></li>
                         <li><a href="#resultados">Resultados de Ventas 2025-2026</a></li>
-                        <li><a href="#contacto">Carrito de Cotización B2B</a></li>
+                        <li><a href="javascript:void(0)" class="open-privacy-modal">Política de Privacidad</a></li>
                     </ul>
                 </div>
 
@@ -2905,21 +2388,124 @@
                     <ul class="footer-links">
                         <li>📍 Cal. César Vallejo Nro. 474, Urb. La Universal 2da Etapa, Santa Anita - Lima</li>
                         <li>👤 Gerente General: Bill Ángel Achahui Cortés</li>
+                        <li>📞 WhatsApp: <a href="https://wa.me/51935467165?text=Hola%20BACORP%20Servicios%20Generales%20S.A.C.%2C%20deseo%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer">+51 937 277 222</a></li>
                         <li>✉️ ventas@bacorp.com.pe</li>
+                        <li>🔒 privacidad@bacorp.com.pe</li>
                         <li>📱 Instagram: @bacorp_Oficial</li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <span>&copy; 2026 BACORP SERVICIOS GENERALES S.A.C. (RUC 20608555146). Todos los derechos reservados.</span>
+                <span>&copy; 2026 BACORP SERVICIOS GENERALES S.A.C. Todos los derechos reservados. | <button type="button" class="footer-privacy-inline open-privacy-modal">Política de Privacidad</button></span>
                 <span>Proyecto Estratégico Integrador UTP • Equipo Consultor: Guia, Felix, Soto, Toscano &amp; Pizarro.</span>
             </div>
         </div>
     </footer>
 
     <!-- ==========================================================================
-         JAVASCRIPT VANILLA: MENÚ, FILTRO CATÁLOGO, CARRITO B2B, PROCESOS Y CRM
+         12. VENTANA MODAL: POLÍTICA DE PRIVACIDAD DE BACORP SERVICIOS GENERALES S.A.C.
+         ========================================================================== -->
+    <div class="privacy-modal-overlay" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+        <div class="privacy-modal-dialog">
+            <div class="privacy-modal-header">
+                <div class="privacy-modal-header-title">
+                    <span>Cumplimiento Ley N.° 29733 • Protección de Datos Personales</span>
+                    <h3 id="privacy-modal-title">POLÍTICA DE PRIVACIDAD DE BACORP SERVICIOS GENERALES S.A.C.</h3>
+                </div>
+                <button type="button" class="privacy-close-btn" id="close-privacy-modal" aria-label="Cerrar Política de Privacidad">&times;</button>
+            </div>
+
+            <div class="privacy-modal-body">
+                <p>
+                    El cumplimiento de la Ley Peruana de Protección de Datos Personales (Ley N.° 29733 y su Reglamento) es muy importante para <strong>BACORP SERVICIOS GENERALES S.A.C.</strong>, identificada con RUC N.° 20608555146, con domicilio fiscal en Cal. César Vallejo Nro. 474, Coo. La Universal 2da Etapa (Mz. N2 Lt. 12), distrito de Santa Anita, provincia y departamento de Lima, en adelante (<strong>BACORP</strong>) y, en general, para todas sus líneas de negocio, divisiones operativas (<strong>BACORP DUAL | BUSINESS</strong> y <strong>BACORP DUAL | K-POP</strong>) y entidades relacionadas cuyo detalle se encuentra en nuestra página web corporativa <strong>www.bacorp.com.pe</strong>. Esta normativa establece que para efectuar el tratamiento de los datos o información de una persona natural es necesario su consentimiento previo, informado, expreso e inequívoco. En caso de tratamiento de datos sensibles, además se requiere el consentimiento por escrito. Por tal motivo, en el uso de redes digitales y en cumplimiento de la referida ley, <strong>BACORP</strong> considerará que usted nos ha brindado adecuadamente su consentimiento cuando disponga de manera positiva en “hacer clic”, “cliquear” o “pinchar”, “dar un toque”, “touch” o “pad” u otros similares cuando se le pregunte por su aceptación a los presentes términos aplicables al tratamiento de sus datos personales. El período de almacenamiento de estos datos será por período indefinido o hasta que se revoque vuestro consentimiento.
+                </p>
+                <p>
+                    Usted puede confiar que <strong>BACORP SERVICIOS GENERALES S.A.C.</strong> ha adoptado todas las medidas legales, técnicas y organizacionales necesarias (respaldadas por nuestras certificaciones internacionales <strong>ISO 14001</strong> e <strong>ISO 37001</strong>) para garantizar la seguridad y confidencialidad de su información personal, y para evitar cualquier manipulación indebida, pérdida accidental, destrucción o acceso no autorizado por parte de terceros a esta información empleando los medios adecuados para contrarrestarlos.
+                </p>
+
+                <h4>1. LA INFORMACIÓN QUE RECOLECTAMOS A TRAVÉS DE NUESTROS SITIOS WEB</h4>
+                <p>
+                    Sólo recolectamos los datos personales que usted nos desee proporcionar o que son necesarios para brindarle (y mejorar) nuestros productos y servicios, y para los fines que se describen en la sección de Finalidades de los presentes términos y que usted acepta libremente. Nosotros recolectamos información personal directa como nombre, DNI o RUC, domicilio, teléfono, correo electrónico y requerimientos comerciales; la que esté expresamente indicada en nuestros sitios web a través de formularios electrónicos, carrito de cotización u otros formatos; la que usted nos proporcione y autorice directa e indirectamente, tal como cookies (información sobre preferencias del usuario cuando visita una página web), conexiones y sistemas de información; todo ello en estricto cumplimiento de la Ley de Protección de Datos Personales.
+                </p>
+
+                <h4>2. GUARDAMOS SU INFORMACIÓN DE MANERA SEGURA</h4>
+                <p>
+                    Usted puede confiar que <strong>BACORP</strong> ha adoptado todas las medidas legales, técnicas y organizacionales necesarias para garantizar la seguridad y confidencialidad de su información personal. Solo personas autorizadas de <strong>BACORP SERVICIOS GENERALES S.A.C.</strong> y de terceros con los que mantenemos una relación contractual (por ejemplo, proveedores de servicios tecnológicos, CRM, operadores logísticos o clientes) podrán tener acceso a y tratar su información personal siempre que se comprometan a respetar la presente Política de Privacidad y la normativa de protección de datos. Todas las personas autorizadas que no pertenecen a <strong>BACORP</strong> y que tienen acceso a sus datos personales lo harán en cumplimiento de los términos establecidos en la legislación aplicable al tratamiento de sus datos personales.
+                </p>
+                <p>
+                    Usted puede acceder a la denominación y código de registro de los bancos de datos personales ante la Autoridad Nacional de Protección de Datos Personales a través de la página web del Ministerio de Justicia y Derechos Humanos, haciendo clic en el enlace <a href="https://prodpe.minjus.gob.pe/prodpe_web/BancoDato_verResultado" target="_blank" rel="noopener noreferrer">https://prodpe.minjus.gob.pe/prodpe_web/BancoDato_verResultado</a>. Los bancos de datos que administra <strong>BACORP SERVICIOS GENERALES S.A.C.</strong> corresponden a Recursos Humanos, Proveedores, Clientes y Prospectos Comerciales (Licitaciones y Eventos), y Control de Seguridad.
+                </p>
+
+                <h4>3. FINALIDADES DEL TRATAMIENTO DE SUS DATOS PERSONALES</h4>
+                <p>
+                    Los datos personales que usted libremente proporciona a través de los canales digitales de <strong>BACORP</strong> serán tratados para los siguientes fines: atender consultas, solicitudes de cotización o reclamos y hacer seguimiento de estos; de brindar su consentimiento, enviar información o publicidad sobre los productos y servicios de <strong>BACORP</strong> (suministro de flotas vehiculares, maquinaria pesada, equipos especializados y alquiler de módulos para eventos y Feria KPOP 2F); de brindar su consentimiento, invitarlo a participar en nuestras ferias, eventos, activaciones, concursos, encuestas de satisfacción postventa, entre otras actividades; inscribirlo en algún programa desarrollado por <strong>BACORP</strong>; gestión y administración interna de nuestra lista de clientes y prospectos en nuestro CRM, estudios de mercado o investigaciones comerciales o estadísticas; realizar procesos de facturación electrónica y registro de comprobantes de pago en general sean de proveedores, clientes u otros; gestionar su postulación a una vacante actual o futura en <strong>BACORP</strong>; realizar evaluación comercial o crediticia, actualizar o verificar su información; o, como fuente de consulta. También se utilizarán sus datos para gestionar, apoyar y obtener información sobre la calidad de nuestros productos y servicios y para prevenir incumplimientos (alteraciones) a nuestra seguridad, la ley, nuestras políticas antisoborno (ISO 37001) y los términos contractuales. Considerando los fines descritos y que a veces el tratamiento de su información corresponde al cumplimiento de obligaciones legales y de contratación pública (SEACE/PLADICOP), usted otorga su consentimiento de manera indefinida. Si no está de acuerdo con el tratamiento posterior de su información, usted podrá proceder de acuerdo a lo indicado en la sección de Ejercicio de Derechos.
+                </p>
+                <p>
+                    Con su consentimiento para el tratamiento de sus datos personales, declara que este prevalecerá sobre cualquier inscripción en el registro “Gracias… no insista” de Indecopi, el que lo reemplace, o cualquier lista de bloqueo para el envío de comunicaciones. Ello no impide el derecho que usted tiene a eliminar sus datos personales o revocar su consentimiento en cualquier momento.
+                </p>
+
+                <h4>4. ACCESO Y TRANSFERENCIA</h4>
+                <p>
+                    <strong>BACORP</strong> no compartirá sus datos personales con terceros para una finalidad distinta a la que usted ha consentido. <strong>BACORP</strong> puede compartir su información personal con sus divisiones internas o aliados estratégicos para los fines que usted ha consentido. <strong>BACORP</strong> también puede compartir sus datos personales con terceros los cuales pueden estar ubicados dentro y fuera del territorio nacional, como es el caso de proveedores de servicios en la nube y gestión comercial (tales como Google LLC con domicilio en 1600 Amphitheatre Pkwy Mountain View, CA 94043 - United States, HubSpot Inc. u otras plataformas tecnológicas similares), pero sólo bajo circunstancias estrictamente limitadas como las que se indican a continuación:
+                </p>
+                <p>
+                    Podemos proporcionar sus datos personales a terceros (como nuestros proveedores de servicios de Internet, administradores de páginas web y cuentas en redes sociales como @bacorp_Oficial y WhatsApp Business, servicios de mensajería, transportes, operadores de montaje de eventos, clientes, etc.) que nos ayudan a mantener y administrar este u otros canales digitales de <strong>BACORP</strong>. Es posible que estos terceros se ubiquen en un territorio distinto al nacional.
+                </p>
+                <p>
+                    También podemos facilitar sus datos personales a organismos de la Administración Pública y autoridades competentes (como OSCE, SUNAT, INDECOPI, Poder Judicial, entre otros) si somos requeridos de hacerlo en virtud de obligaciones establecidas en ley. En algunos casos, debemos también proporcionar su información personal a las referidas entidades con objeto del desarrollo de un proceso de contratación pública, legal, judicial y/o administrativo; para contestar cualquier reclamación o demanda; o para proteger los derechos legítimos de <strong>BACORP SERVICIOS GENERALES S.A.C.</strong>, sus clientes y cualquier otro usuario.
+                </p>
+
+                <h4>5. EJERCICIO DE SUS DERECHOS COMO TITULAR DE DATOS PERSONALES</h4>
+                <p>
+                    Usted puede ejercer los derechos que como titular de datos personales le asisten (Derechos ARCO: acceso, rectificación, cancelación, oposición, información o revocación). Para tal efecto, puede enviar una comunicación gratuita al correo electrónico oficial <a href="mailto:privacidad@bacorp.com.pe">privacidad@bacorp.com.pe</a> o presentarla en nuestro domicilio fiscal en Cal. César Vallejo Nro. 474, Santa Anita - Lima.
+                </p>
+
+                <h4>6. USO DE COOKIES Y TECNOLOGÍAS DE RASTREO</h4>
+                <p>
+                    <strong>BACORP</strong> utiliza la tecnología de seguimiento ("Cookies") para recopilar información técnica, tales como tipo de navegador y el sistema operativo, página de referencia, avance a través del sitio, dominio ISP, entre otros, con el objeto de entender la manera en que los visitantes utilizan el sitio web de <strong>BACORP</strong>. El uso de cookies nos ayuda a diseñar esta página web a la medida de sus necesidades. Toda la información de cookies, <strong>BACORP</strong> la guarda en formatos que no permiten identificar a su titular. Sin perjuicio de ello, dicha información no será compartida con terceros y no se utilizará para el envío de comunicaciones no solicitadas.
+                </p>
+
+                <h4>7. USO DEL SITIO WEB DE BACORP POR PARTE DE MENORES DE EDAD</h4>
+                <p>
+                    Los sitios web de <strong>BACORP SERVICIOS GENERALES S.A.C.</strong> no están diseñados ni destinados a menores de edad y, en consecuencia, no recopilan datos de menores de edad. Si usted es menor de edad, por favor no utilice este sitio web. Si usted tiene menos de 18 años y es mayor de 14 (por ejemplo, asistentes o interesados en eventos culturales K-POP), usted debe contar con la autorización expresa de sus padres o tutor para el uso de este sitio web. Si en algún canal digital de <strong>BACORP</strong> usted nos proporciona sus datos personales y es mayor de 14 pero menor de 18 años, usted deberá proporcionar los datos de contacto de sus padres o tutor a efectos de que <strong>BACORP</strong> pueda verificar su consentimiento.
+                </p>
+
+                <h4>8. MODIFICACIONES A LA PRESENTE POLÍTICA DE PRIVACIDAD</h4>
+                <p>
+                    Con motivo de la mejora continua de nuestros procesos, <strong>BACORP</strong> podrá realizar modificaciones y correcciones a esta Política de Privacidad, a las cuales usted da su conformidad. Por favor, verifique estos términos regularmente para consultar los cambios que puedan haber existido y de qué manera le pueden afectar.
+                </p>
+                <p style="margin-bottom: 0;">
+                    Así mismo, en caso de no brindar vuestro consentimiento, vuestros datos no podrán ser tratados más allá de la relación comercial o contractual que eventualmente podría generarse, no pudiendo enviarle invitaciones a eventos, ferias, seminarios, capacitaciones, talleres, concursos u otros similares.
+                </p>
+            </div>
+
+            <div class="privacy-modal-footer">
+                <small>BACORP SERVICIOS GENERALES S.A.C. • RUC 20608555146 • Santa Anita, Lima - Perú</small>
+                <button type="button" class="btn btn-orange" id="accept-privacy-modal" style="padding: 0.65rem 1.35rem; font-size: 0.84rem;">
+                    Entendido y Aceptar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         13. BOTÓN FLOTANTE DE WHATSAPP AL LADO DERECHO (+51 937 277 222)
+         ========================================================================== -->
+    <a href="https://wa.me/51935467165?text=Hola%20BACORP%20Servicios%20Generales%20S.A.C.%2C%20deseo%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n."
+       class="whatsapp-float-btn"
+       id="whatsapp-float-btn"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chatear por WhatsApp con BACORP al 937 277 222">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.354.614 4.652 1.78 6.678L2.56 29.333l6.835-1.792a13.27 13.27 0 0 0 6.609 1.763h.006c7.363 0 13.323-5.973 13.323-13.336 0-3.562-1.387-6.911-3.906-9.43-2.52-2.519-5.868-3.905-9.419-3.905zm7.835 18.926c-.327.92-1.894 1.758-2.646 1.871-.676.102-1.531.145-2.467-.152-.568-.18-1.298-.421-2.238-.825-3.939-1.701-6.512-5.673-6.709-5.935-.197-.262-1.608-2.138-1.608-4.078 0-1.94 1.016-2.893 1.377-3.287.36-.393.787-.492 1.049-.492.262 0 .524.003.753.014.242.011.566-.092.886.676.327.786 1.114 2.712 1.212 2.909.098.197.164.426.033.688-.131.262-.197.426-.393.655-.197.23-.414.513-.59.688-.197.197-.402.411-.173.804.229.393 1.019 1.681 2.188 2.723 1.503 1.34 2.771 1.755 3.164 1.952.393.197.623.164.852-.098.23-.262.983-1.146 1.245-1.54.262-.393.524-.328.885-.197.361.131 2.293 1.081 2.686 1.278.393.197.655.295.754.459.098.164.098.95-.229 1.87z"/>
+        </svg>
+    </a>
+    <span class="whatsapp-tooltip" aria-hidden="true">WhatsApp BACORP • 937 277 222</span>
+
+    <!-- ==========================================================================
+         JAVASCRIPT VANILLA: MENÚ, FILTRO CATÁLOGO, CARRITO B2B, PROCESOS, MODAL PRIVACIDAD Y WHATSAPP
          ========================================================================== -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
@@ -2996,140 +2582,76 @@
                 stepsLic.style.display = 'none';
             });
 
-            /* 4. Carrito de Cotización B2B/B2G (Propuesta E-commerce Pág. 14 TA3) */
             let quoteCart = [];
             const navCartCount = document.getElementById('nav-cart-count');
-            const formCartCount = document.getElementById('form-cart-count');
-            const quoteCartItemsBox = document.getElementById('quote-cart-items');
-            const clearCartBtn = document.getElementById('clear-cart-btn');
-            const lineaSelect = document.getElementById('linea');
             const addQuoteButtons = document.querySelectorAll('.add-quote-btn');
+            const waFloatBtn = document.getElementById('whatsapp-float-btn');
+            const waPhone = '51935467165';
 
-            function renderQuoteCart() {
-                navCartCount.textContent = quoteCart.length;
-                formCartCount.textContent = quoteCart.length;
-
-                if (quoteCart.length === 0) {
-                    quoteCartItemsBox.innerHTML = '<span style="font-size: 0.8rem; color: var(--bacorp-gray-mid);">Aún no has añadido vehículos o módulos desde el catálogo. Puedes agregarlos arriba o describir tu necesidad abajo.</span>';
-                    addQuoteButtons.forEach(btn => {
-                        btn.classList.remove('added');
-                        btn.textContent = '+ Añadir al Carrito de Cotización';
-                    });
-                    return;
+            function updateWhatsAppLink() {
+                let message = 'Hola BACORP Servicios Generales S.A.C., deseo solicitar información y cotización.';
+                if (quoteCart.length > 0) {
+                    message = `Hola BACORP Servicios Generales S.A.C., deseo cotizar los siguientes ítems:\n- ${quoteCart.join('\n- ')}`;
                 }
-
-                quoteCartItemsBox.innerHTML = quoteCart.map((item, idx) => `
-                    <span class="cart-chip">
-                        <span>${item}</span>
-                        <button type="button" data-remove="${idx}" title="Quitar ítem">&times;</button>
-                    </span>
-                `).join('');
-
-                quoteCartItemsBox.querySelectorAll('[data-remove]').forEach(remBtn => {
-                    remBtn.addEventListener('click', () => {
-                        const i = parseInt(remBtn.getAttribute('data-remove'), 10);
-                        quoteCart.splice(i, 1);
-                        renderQuoteCart();
-                    });
-                });
+                waFloatBtn.href = `https://wa.me/${waPhone}?text=${encodeURIComponent(message)}`;
             }
 
             addQuoteButtons.forEach(btn => {
                 btn.addEventListener('click', () => {
                     const itemName = btn.getAttribute('data-item');
-                    const itemLine = btn.getAttribute('data-line');
+                    const index = quoteCart.indexOf(itemName);
 
-                    if (!quoteCart.includes(itemName)) {
+                    if (index === -1) {
                         quoteCart.push(itemName);
-                    }
-
-                    btn.classList.add('added');
-                    btn.textContent = '✔ Añadido al Cotizador';
-
-                    if (itemLine === 'business') {
-                        lineaSelect.value = 'Vehículos y equipos (BACORP BUSINESS)';
+                        btn.classList.add('added');
+                        btn.textContent = '✔ Añadido al Cotizador';
                     } else {
-                        lineaSelect.value = 'Módulos K-POP (Feria KPOP 2F / Eventos)';
+                        quoteCart.splice(index, 1);
+                        btn.classList.remove('added');
+                        btn.textContent = '+ Añadir al Carrito de Cotización';
                     }
 
-                    renderQuoteCart();
+                    navCartCount.textContent = quoteCart.length;
+                    updateWhatsAppLink();
                 });
             });
 
-            clearCartBtn.addEventListener('click', () => {
-                quoteCart = [];
-                renderQuoteCart();
-            });
+            /* 5. Lógica de Apertura y Cierre del Modal de Política de Privacidad */
+            const privacyModal = document.getElementById('privacy-modal');
+            const openPrivacyBtns = document.querySelectorAll('.open-privacy-modal');
+            const closePrivacyBtn = document.getElementById('close-privacy-modal');
+            const acceptPrivacyBtn = document.getElementById('accept-privacy-modal');
 
-            /* 5. Validación del Formulario y Simulación de Registro en Matriz CRM (Pág. 20 y 35 TA3) */
-            const crmForm = document.getElementById('bacorp-crm-form');
-            const crmConfirmation = document.getElementById('crm-confirmation');
-            const crmRowPreview = document.getElementById('crm-row-preview');
-            const newQuoteBtn = document.getElementById('new-quote-btn');
+            function openPrivacyModal() {
+                privacyModal.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            }
 
-            crmForm.addEventListener('submit', (e) => {
-                e.preventDefault();
+            function closePrivacyModal() {
+                privacyModal.classList.remove('open');
+                document.body.style.overflow = '';
+            }
 
-                const linea = document.getElementById('linea');
-                const cliente = document.getElementById('cliente');
-                const ruc = document.getElementById('ruc');
-                const email = document.getElementById('email');
-                const telefono = document.getElementById('telefono');
-                const canal = document.getElementById('canal');
-                const detalle = document.getElementById('detalle');
-                const consent = document.getElementById('consent');
-
-                const validations = [
-                    { el: linea, grp: 'grp-linea', ok: linea.value.trim() !== '' },
-                    { el: cliente, grp: 'grp-cliente', ok: cliente.value.trim().length >= 2 },
-                    { el: ruc, grp: 'grp-ruc', ok: /^(\d{8}|\d{11})$/.test(ruc.value.trim()) },
-                    { el: email, grp: 'grp-email', ok: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()) },
-                    { el: telefono, grp: 'grp-telefono', ok: telefono.value.trim().length >= 7 },
-                    { el: detalle, grp: 'grp-detalle', ok: detalle.value.trim().length >= 10 },
-                    { el: consent, grp: 'grp-consent', ok: consent.checked }
-                ];
-
-                let allValid = true;
-                validations.forEach(v => {
-                    const g = document.getElementById(v.grp);
-                    if (!v.ok) {
-                        g.classList.add('has-error');
-                        v.el.classList.add('error');
-                        allValid = false;
-                    } else {
-                        g.classList.remove('has-error');
-                        v.el.classList.remove('error');
-                    }
+            openPrivacyBtns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    openPrivacyModal();
                 });
-
-                if (!allValid) return;
-
-                const codeNum = Math.floor(100 + Math.random() * 900);
-                const today = new Date().toLocaleDateString('es-PE');
-
-                crmRowPreview.innerHTML = `
-                    <tr>
-                        <td><strong style="color:var(--bacorp-orange);">MKT-${codeNum}</strong></td>
-                        <td>${today}</td>
-                        <td>${cliente.value.replace(/</g, '&lt;')} (${ruc.value})</td>
-                        <td>${linea.value}</td>
-                        <td>${canal.value}</td>
-                        <td><span style="background:#FEF3C7; color:#D97706; padding:2px 6px; border-radius:4px; font-weight:700;">Cotización solicitada</span></td>
-                        <td>Coordinar propuesta (&lt;18h)</td>
-                        <td>Área Comercial</td>
-                    </tr>
-                `;
-
-                crmForm.style.display = 'none';
-                crmConfirmation.classList.add('active');
             });
 
-            newQuoteBtn.addEventListener('click', () => {
-                crmForm.reset();
-                quoteCart = [];
-                renderQuoteCart();
-                crmConfirmation.classList.remove('active');
-                crmForm.style.display = 'block';
+            closePrivacyBtn.addEventListener('click', closePrivacyModal);
+            acceptPrivacyBtn.addEventListener('click', closePrivacyModal);
+
+            privacyModal.addEventListener('click', (e) => {
+                if (e.target === privacyModal) {
+                    closePrivacyModal();
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && privacyModal.classList.contains('open')) {
+                    closePrivacyModal();
+                }
             });
         });
     </script>
