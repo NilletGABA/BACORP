@@ -16,25 +16,22 @@
            1. VARIABLES CSS - MANUAL DE IDENTIDAD CORPORATIVA BACORP (TA3 PÁG. 9-10)
            ========================================================================== */
         :root {
-            /* Colores Institucionales Oficiales */
-            --bacorp-orange: #FF6600;          /* Naranja principal: Energía, dinamismo, confianza */
+            --bacorp-orange: #FF6600;
             --bacorp-orange-hover: #E05500;
             --bacorp-orange-soft: #FFF2E8;
             --bacorp-orange-border: rgba(255, 102, 0, 0.35);
 
-            --bacorp-gray-dark: #4D4D4D;       /* Gris oscuro oficial: Profesionalismo, solidez, seguridad */
-            --bacorp-charcoal: #22252A;        /* Variante profunda para cabeceras y alto contraste */
-            --bacorp-navy-dark: #141821;       /* Fondo institucional oscuro */
+            --bacorp-gray-dark: #4D4D4D;
+            --bacorp-charcoal: #22252A;
+            --bacorp-navy-dark: #141821;
             --bacorp-gray-mid: #6B7280;
-            --bacorp-gray-light: #D9D9D9;      /* Gris claro oficial: Equilibrio, limpieza, modernidad */
+            --bacorp-gray-light: #D9D9D9;
             --bacorp-bg-soft: #F7F8FA;
-            --bacorp-white: #FFFFFF;           /* Blanco oficial: Claridad, orden, simplicidad */
+            --bacorp-white: #FFFFFF;
 
-            /* Acento Secundario para Sub-línea K-POP 2F */
             --kpop-accent: #7C3AED;
             --kpop-soft: #F3E8FF;
 
-            /* Estados Semánticos y Certificaciones */
             --iso-green: #059669;
             --iso-green-bg: #D1FAE5;
             --status-blue: #2563EB;
@@ -42,14 +39,12 @@
             --whatsapp-green: #25D366;
             --whatsapp-green-hover: #1EBE5D;
 
-            /* Tipografías Oficiales */
             --font-heading: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
             --font-body: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
 
-            /* Layout y Dimensiones */
             --container-width: 1280px;
             --topbar-height: 38px;
-            --navbar-height: 86px;
+            --navbar-height: 82px;
             --radius-sm: 6px;
             --radius-md: 10px;
             --radius-lg: 16px;
@@ -75,6 +70,8 @@
             scroll-behavior: smooth;
             scroll-padding-top: calc(var(--navbar-height) + 16px);
             font-size: 16px;
+            overflow-x: clip;
+            width: 100%;
         }
 
         body {
@@ -82,8 +79,26 @@
             color: var(--bacorp-gray-dark);
             background-color: var(--bacorp-bg-soft);
             line-height: 1.6;
-            overflow-x: hidden;
+            overflow-x: clip;
+            width: 100%;
+            max-width: 100vw;
             -webkit-font-smoothing: antialiased;
+        }
+
+        main, section, header, footer {
+            max-width: 100%;
+        }
+
+        /* Evita que elementos de grids o flex se estiren más allá de su columna */
+        .grid-4-cols > *,
+        .grid-3-cols > *,
+        .catalog-grid > *,
+        .stats-cards-grid > *,
+        .process-steps-grid > *,
+        .values-strip-grid > *,
+        .mv-grid > *,
+        .footer-grid > * {
+            min-width: 0;
         }
 
         h1, h2, h3, h4, h5, h6 {
@@ -91,6 +106,11 @@
             color: var(--bacorp-charcoal);
             line-height: 1.2;
             letter-spacing: -0.015em;
+            overflow-wrap: break-word;
+        }
+
+        p, li, span, a, strong {
+            overflow-wrap: break-word;
         }
 
         a {
@@ -125,16 +145,16 @@
             width: 100%;
             max-width: var(--container-width);
             margin: 0 auto;
-            padding: 0 1.5rem;
+            padding: 0 1.25rem;
         }
 
         .section-padding {
-            padding: 5.5rem 0;
+            padding: 4.5rem 0;
         }
 
         .section-header {
             max-width: 780px;
-            margin: 0 auto 3.5rem;
+            margin: 0 auto 3rem;
             text-align: center;
         }
 
@@ -142,14 +162,16 @@
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            padding: 0.38rem 1rem;
+            padding: 0.38rem 0.95rem;
             border-radius: 999px;
             font-family: var(--font-heading);
-            font-size: 0.76rem;
+            font-size: 0.72rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.08em;
-            margin-bottom: 0.9rem;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.85rem;
+            max-width: 100%;
+            text-align: center;
         }
 
         .tag-orange {
@@ -165,14 +187,14 @@
         }
 
         .section-title {
-            font-size: clamp(1.8rem, 3.2vw, 2.55rem);
+            font-size: clamp(1.65rem, 3.2vw, 2.55rem);
             font-weight: 800;
-            margin-bottom: 1rem;
+            margin-bottom: 0.9rem;
             color: var(--bacorp-charcoal);
         }
 
         .section-subtitle {
-            font-size: 1.05rem;
+            font-size: clamp(0.95rem, 1.5vw, 1.05rem);
             color: var(--bacorp-gray-dark);
             line-height: 1.65;
         }
@@ -182,14 +204,15 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.6rem;
-            padding: 0.85rem 1.65rem;
+            gap: 0.55rem;
+            padding: 0.85rem 1.45rem;
             font-family: var(--font-heading);
-            font-size: 0.9rem;
+            font-size: 0.86rem;
             font-weight: 700;
             border-radius: var(--radius-md);
             transition: all var(--transition);
-            white-space: nowrap;
+            max-width: 100%;
+            text-align: center;
         }
 
         .btn-orange {
@@ -230,12 +253,12 @@
         }
 
         /* ==========================================================================
-           3. TOPBAR INSTITUCIONAL Y BARRA DE NAVEGACIÓN (CON LOGO OFICIAL SVG)
+           3. TOPBAR INSTITUCIONAL Y BARRA DE NAVEGACIÓN
            ========================================================================== */
         .topbar {
             background-color: var(--bacorp-navy-dark);
             color: var(--bacorp-gray-light);
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             padding: 0.45rem 0;
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
@@ -245,20 +268,20 @@
             align-items: center;
             justify-content: space-between;
             flex-wrap: wrap;
-            gap: 0.75rem;
+            gap: 0.6rem;
         }
 
         .topbar-left, .topbar-right {
             display: flex;
             align-items: center;
             flex-wrap: wrap;
-            gap: 1.15rem;
+            gap: 1rem;
         }
 
         .topbar-item {
             display: inline-flex;
             align-items: center;
-            gap: 0.4rem;
+            gap: 0.35rem;
         }
 
         .topbar-item strong {
@@ -269,10 +292,10 @@
             background-color: rgba(255, 102, 0, 0.2);
             color: #FF8533;
             border: 1px solid rgba(255, 102, 0, 0.4);
-            padding: 0.1rem 0.5rem;
+            padding: 0.1rem 0.45rem;
             border-radius: 4px;
             font-weight: 700;
-            font-size: 0.72rem;
+            font-size: 0.7rem;
         }
 
         /* Navbar Principal */
@@ -281,8 +304,8 @@
             top: 0;
             left: 0;
             width: 100%;
-            height: var(--navbar-height);
-            background-color: rgba(255, 255, 255, 0.97);
+            min-height: var(--navbar-height);
+            background-color: rgba(255, 255, 255, 0.98);
             backdrop-filter: blur(12px);
             border-bottom: 2px solid var(--bacorp-gray-light);
             z-index: 1000;
@@ -291,7 +314,6 @@
 
         .navbar.scrolled {
             box-shadow: var(--shadow-md);
-            height: 78px;
             border-bottom-color: var(--bacorp-orange);
         }
 
@@ -299,22 +321,24 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 100%;
-            gap: 1rem;
+            min-height: var(--navbar-height);
+            gap: 0.75rem;
+            padding-top: 0.35rem;
+            padding-bottom: 0.35rem;
         }
 
-        /* Logotipo Oficial BACORP Recreación Fiel */
         .bacorp-brand-wrap {
             display: flex;
             align-items: center;
-            gap: 0.9rem;
-            flex-shrink: 0;
+            gap: 0.75rem;
+            min-width: 0;
         }
 
         .bacorp-logo-box {
             display: flex;
             align-items: center;
-            gap: 0.55rem;
+            gap: 0.45rem;
+            min-width: 0;
         }
 
         .bacorp-wordmark {
@@ -325,7 +349,7 @@
 
         .bacorp-wordmark-main {
             font-family: var(--font-heading);
-            font-size: 1.75rem;
+            font-size: clamp(1.35rem, 2.2vw, 1.75rem);
             font-weight: 900;
             color: var(--bacorp-orange);
             letter-spacing: 0.02em;
@@ -333,17 +357,16 @@
 
         .bacorp-wordmark-sub {
             font-family: var(--font-heading);
-            font-size: 0.55rem;
+            font-size: clamp(0.45rem, 0.75vw, 0.55rem);
             font-weight: 700;
             color: var(--bacorp-gray-dark);
-            letter-spacing: 0.17em;
+            letter-spacing: 0.14em;
             margin-top: 3px;
-            white-space: nowrap;
         }
 
         .bacorp-gear-svg {
-            width: 44px;
-            height: 44px;
+            width: 40px;
+            height: 40px;
             flex-shrink: 0;
             transition: transform 0.5s ease;
         }
@@ -356,37 +379,38 @@
             width: 1.5px;
             height: 36px;
             background-color: #B0B5BC;
+            flex-shrink: 0;
         }
 
         .bacorp-brand-slogan {
             font-family: var(--font-heading);
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             line-height: 1.25;
             color: var(--bacorp-orange);
             font-weight: 500;
-            max-width: 145px;
+            max-width: 140px;
         }
 
         .bacorp-brand-slogan strong {
             font-weight: 800;
         }
 
-        /* Enlaces del Navbar */
+        /* Enlaces del Navbar (Escritorio) */
         .nav-menu {
             display: flex;
             align-items: center;
-            gap: 1.25rem;
+            gap: 1.1rem;
         }
 
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 1.15rem;
+            gap: 1rem;
         }
 
         .nav-link {
             font-family: var(--font-heading);
-            font-size: 0.84rem;
+            font-size: 0.82rem;
             font-weight: 700;
             color: var(--bacorp-gray-dark);
             padding: 0.35rem 0;
@@ -418,7 +442,8 @@
         .nav-actions {
             display: flex;
             align-items: center;
-            gap: 0.65rem;
+            gap: 0.6rem;
+            flex-shrink: 0;
         }
 
         .cart-trigger-btn {
@@ -426,15 +451,16 @@
             display: inline-flex;
             align-items: center;
             gap: 0.45rem;
-            padding: 0.6rem 0.95rem;
+            padding: 0.55rem 0.85rem;
             border-radius: var(--radius-md);
             background-color: var(--bacorp-bg-soft);
             border: 1.5px solid var(--bacorp-gray-light);
             font-family: var(--font-heading);
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 700;
             color: var(--bacorp-charcoal);
             transition: all var(--transition);
+            white-space: nowrap;
         }
 
         .cart-trigger-btn:hover {
@@ -453,13 +479,14 @@
             text-align: center;
         }
 
-        /* Menú Hamburguesa Móvil */
+        /* Menú Hamburguesa Móvil / Tablet */
         .menu-toggle {
             display: none;
             flex-direction: column;
             justify-content: space-between;
-            width: 28px;
-            height: 20px;
+            width: 30px;
+            height: 22px;
+            flex-shrink: 0;
             z-index: 1002;
         }
 
@@ -472,7 +499,7 @@
         }
 
         .menu-toggle.active .bar:nth-child(1) {
-            transform: translateY(8.5px) rotate(45deg);
+            transform: translateY(9.5px) rotate(45deg);
             background-color: var(--bacorp-orange);
         }
 
@@ -481,7 +508,7 @@
         }
 
         .menu-toggle.active .bar:nth-child(3) {
-            transform: translateY(-8.5px) rotate(-45deg);
+            transform: translateY(-9.5px) rotate(-45deg);
             background-color: var(--bacorp-orange);
         }
 
@@ -490,7 +517,7 @@
            ========================================================================== */
         .hero {
             position: relative;
-            padding: 4.5rem 0 5rem;
+            padding: 4rem 0 4.5rem;
             background-color: var(--bacorp-navy-dark);
             background-image:
                 linear-gradient(110deg, rgba(20, 24, 33, 0.96) 0%, rgba(20, 24, 33, 0.88) 55%, rgba(77, 77, 77, 0.78) 100%),
@@ -506,8 +533,8 @@
             position: absolute;
             bottom: 0;
             right: 0;
-            width: 340px;
-            height: 12px;
+            width: min(340px, 60%);
+            height: 10px;
             background: linear-gradient(90deg, transparent 0%, var(--bacorp-orange) 30%);
         }
 
@@ -515,33 +542,34 @@
             position: relative;
             z-index: 2;
             display: grid;
-            grid-template-columns: 1.25fr 0.85fr;
-            gap: 3rem;
+            grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+            gap: 2.5rem;
             align-items: center;
         }
 
         .hero-campaign-pill {
             display: inline-flex;
             align-items: center;
-            gap: 0.6rem;
-            padding: 0.42rem 1rem;
+            gap: 0.5rem;
+            padding: 0.42rem 0.9rem;
             background: rgba(255, 102, 0, 0.16);
             border: 1px solid rgba(255, 102, 0, 0.45);
             border-radius: 999px;
             color: #FF8533;
             font-family: var(--font-heading);
-            font-size: 0.78rem;
+            font-size: 0.72rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 0.06em;
-            margin-bottom: 1.25rem;
+            letter-spacing: 0.05em;
+            margin-bottom: 1.15rem;
+            max-width: 100%;
         }
 
         .hero-title {
-            font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+            font-size: clamp(1.85rem, 4.2vw, 3.35rem);
             font-weight: 900;
             color: var(--bacorp-white);
-            line-height: 1.12;
+            line-height: 1.14;
             margin-bottom: 1rem;
         }
 
@@ -550,29 +578,28 @@
         }
 
         .hero-descriptor {
-            display: inline-block;
+            display: block;
             font-family: var(--font-heading);
-            font-size: 1.05rem;
+            font-size: clamp(0.92rem, 1.5vw, 1.05rem);
             font-weight: 700;
             color: var(--bacorp-gray-light);
             border-left: 4px solid var(--bacorp-orange);
             padding-left: 0.85rem;
-            margin-bottom: 1.25rem;
+            margin-bottom: 1.15rem;
         }
 
         .hero-subtitle {
-            font-size: 1.05rem;
+            font-size: clamp(0.95rem, 1.5vw, 1.05rem);
             color: #CBD5E1;
             max-width: 640px;
-            margin-bottom: 2rem;
+            margin-bottom: 1.85rem;
             line-height: 1.65;
         }
 
         .hero-actions {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.9rem;
-            margin-bottom: 2.5rem;
+            gap: 0.85rem;
         }
 
         /* ==========================================================================
@@ -581,28 +608,28 @@
         .brand-values-strip {
             background-color: var(--bacorp-white);
             border-bottom: 1px solid var(--bacorp-gray-light);
-            padding: 2.25rem 0;
+            padding: 2rem 0;
         }
 
         .values-strip-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.5rem;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.25rem;
         }
 
         .value-graphic-item {
             display: flex;
             align-items: center;
-            gap: 1rem;
-            padding: 0.75rem 1rem;
+            gap: 0.9rem;
+            padding: 0.8rem 0.95rem;
             border-radius: var(--radius-md);
             background-color: var(--bacorp-bg-soft);
             border-left: 4px solid var(--bacorp-orange);
         }
 
         .value-graphic-icon {
-            width: 48px;
-            height: 48px;
+            width: 44px;
+            height: 44px;
             border-radius: var(--radius-sm);
             background-color: var(--bacorp-orange-soft);
             color: var(--bacorp-orange);
@@ -613,7 +640,7 @@
         }
 
         .value-graphic-item h4 {
-            font-size: 0.98rem;
+            font-size: 0.95rem;
             font-weight: 800;
             margin-bottom: 0.15rem;
         }
@@ -621,6 +648,7 @@
         .value-graphic-item p {
             font-size: 0.82rem;
             color: var(--bacorp-gray-dark);
+            line-height: 1.4;
         }
 
         /* ==========================================================================
@@ -632,16 +660,15 @@
 
         .mv-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.75rem;
-            margin-bottom: 2rem;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.5rem;
         }
 
         .mv-card {
             background-color: var(--bacorp-white);
             border: 1px solid var(--bacorp-gray-light);
             border-radius: var(--radius-lg);
-            padding: 2rem;
+            padding: 1.75rem;
             box-shadow: var(--shadow-sm);
             position: relative;
             overflow: hidden;
@@ -658,11 +685,11 @@
         }
 
         .mv-card h3 {
-            font-size: 1.25rem;
-            margin-bottom: 0.85rem;
+            font-size: 1.15rem;
+            margin-bottom: 0.8rem;
             display: flex;
             align-items: center;
-            gap: 0.6rem;
+            gap: 0.5rem;
         }
 
         .mv-card p {
@@ -675,7 +702,7 @@
            7. UNIDADES DE NEGOCIO
            ========================================================================== */
         .division-section {
-            padding: 5.5rem 0;
+            padding: 4.5rem 0;
         }
 
         .division-business {
@@ -702,8 +729,8 @@
             flex-wrap: wrap;
             align-items: flex-end;
             justify-content: space-between;
-            gap: 1.5rem;
-            margin-bottom: 3rem;
+            gap: 1.25rem;
+            margin-bottom: 2.5rem;
             padding-bottom: 1.5rem;
             border-bottom: 2px solid var(--bacorp-gray-light);
         }
@@ -715,35 +742,37 @@
         .postor-badge-card {
             background-color: var(--bacorp-charcoal);
             color: var(--bacorp-white);
-            padding: 1rem 1.35rem;
+            padding: 1rem 1.25rem;
             border-radius: var(--radius-md);
             border-left: 4px solid var(--bacorp-orange);
             font-size: 0.82rem;
+            max-width: 100%;
         }
 
         .postor-badge-card strong {
             color: var(--bacorp-orange);
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             display: block;
+            margin-bottom: 0.25rem;
         }
 
         .grid-4-cols {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.5rem;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.35rem;
         }
 
         .grid-3-cols {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.75rem;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.5rem;
         }
 
         .unit-card {
             background-color: var(--bacorp-bg-soft);
             border: 1px solid var(--bacorp-gray-light);
             border-radius: var(--radius-lg);
-            padding: 1.85rem 1.5rem;
+            padding: 1.65rem 1.35rem;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
@@ -751,7 +780,7 @@
         }
 
         .unit-card:hover {
-            transform: translateY(-6px);
+            transform: translateY(-5px);
             box-shadow: var(--shadow-md);
             border-color: var(--bacorp-orange);
         }
@@ -769,42 +798,42 @@
         }
 
         .unit-icon {
-            width: 52px;
-            height: 52px;
+            width: 48px;
+            height: 48px;
             border-radius: var(--radius-md);
             background-color: var(--bacorp-orange);
             color: var(--bacorp-white);
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 1.25rem;
+            margin-bottom: 1.15rem;
         }
 
         .unit-card h3 {
-            font-size: 1.18rem;
-            margin-bottom: 0.65rem;
+            font-size: 1.1rem;
+            margin-bottom: 0.6rem;
         }
 
         .unit-card p {
-            font-size: 0.9rem;
-            margin-bottom: 1.25rem;
-            opacity: 0.9;
+            font-size: 0.88rem;
+            margin-bottom: 1.15rem;
+            opacity: 0.92;
         }
 
         .unit-list {
             border-top: 1px solid rgba(150, 150, 150, 0.25);
-            padding-top: 1rem;
+            padding-top: 0.9rem;
             display: flex;
             flex-direction: column;
             gap: 0.45rem;
-            font-size: 0.83rem;
+            font-size: 0.82rem;
             font-weight: 500;
         }
 
         .unit-list li {
             display: flex;
-            align-items: center;
-            gap: 0.45rem;
+            align-items: flex-start;
+            gap: 0.5rem;
         }
 
         .unit-list li span.dot {
@@ -813,6 +842,7 @@
             border-radius: 50%;
             background-color: var(--bacorp-orange);
             flex-shrink: 0;
+            margin-top: 0.42rem;
         }
 
         /* ==========================================================================
@@ -826,23 +856,26 @@
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 0.75rem;
-            margin-bottom: 2.75rem;
+            gap: 0.65rem;
+            margin-bottom: 2.25rem;
         }
 
         .tab-btn {
             display: inline-flex;
             align-items: center;
-            gap: 0.55rem;
-            padding: 0.8rem 1.5rem;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.72rem 1.15rem;
             border-radius: var(--radius-md);
             font-family: var(--font-heading);
-            font-size: 0.88rem;
+            font-size: 0.82rem;
             font-weight: 700;
             color: var(--bacorp-gray-dark);
             background-color: var(--bacorp-white);
             border: 1.5px solid var(--bacorp-gray-light);
             transition: all var(--transition);
+            max-width: 100%;
+            text-align: center;
         }
 
         .tab-btn:hover {
@@ -864,7 +897,7 @@
 
         .tab-pill {
             font-size: 0.72rem;
-            padding: 0.12rem 0.5rem;
+            padding: 0.1rem 0.45rem;
             border-radius: 999px;
             background-color: var(--bacorp-gray-light);
             color: var(--bacorp-charcoal);
@@ -872,8 +905,8 @@
 
         .catalog-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.5rem;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.35rem;
         }
 
         .catalog-card {
@@ -892,14 +925,14 @@
         }
 
         .catalog-card:hover {
-            transform: translateY(-6px);
+            transform: translateY(-5px);
             box-shadow: var(--shadow-lg);
             border-color: var(--bacorp-orange);
         }
 
         .catalog-img-box {
             position: relative;
-            height: 195px;
+            height: 185px;
             background-color: var(--bacorp-charcoal);
             overflow: hidden;
         }
@@ -917,12 +950,12 @@
 
         .catalog-badge {
             position: absolute;
-            top: 0.75rem;
-            left: 0.75rem;
-            padding: 0.28rem 0.7rem;
+            top: 0.7rem;
+            left: 0.7rem;
+            padding: 0.25rem 0.65rem;
             border-radius: 4px;
             font-family: var(--font-heading);
-            font-size: 0.7rem;
+            font-size: 0.68rem;
             font-weight: 800;
             text-transform: uppercase;
         }
@@ -938,37 +971,43 @@
         }
 
         .catalog-body {
-            padding: 1.35rem;
+            padding: 1.25rem;
             display: flex;
             flex-direction: column;
             flex-grow: 1;
         }
 
         .catalog-body h3 {
-            font-size: 1.05rem;
-            margin-bottom: 0.4rem;
+            font-size: 1rem;
+            margin-bottom: 0.35rem;
         }
 
         .catalog-body p {
-            font-size: 0.84rem;
+            font-size: 0.83rem;
             color: var(--bacorp-gray-mid);
-            margin-bottom: 1rem;
+            margin-bottom: 0.9rem;
         }
 
         .spec-list {
             background-color: var(--bacorp-bg-soft);
             border-radius: var(--radius-sm);
-            padding: 0.75rem;
-            margin-bottom: 1.15rem;
-            font-size: 0.78rem;
+            padding: 0.7rem;
+            margin-bottom: 1rem;
+            font-size: 0.77rem;
             flex-grow: 1;
         }
 
         .spec-list li {
             display: flex;
             justify-content: space-between;
-            padding: 0.22rem 0;
+            align-items: flex-start;
+            gap: 0.5rem;
+            padding: 0.25rem 0;
             border-bottom: 1px dashed var(--bacorp-gray-light);
+        }
+
+        .spec-list li strong {
+            text-align: right;
         }
 
         .spec-list li:last-child {
@@ -977,8 +1016,8 @@
 
         .add-quote-btn {
             width: 100%;
-            padding: 0.7rem;
-            font-size: 0.82rem;
+            padding: 0.68rem 0.75rem;
+            font-size: 0.78rem;
             border-radius: var(--radius-sm);
         }
 
@@ -998,31 +1037,31 @@
 
         .stats-cards-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.5rem;
-            margin-bottom: 3.5rem;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 3rem;
         }
 
         .stat-box {
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: var(--radius-lg);
-            padding: 1.75rem 1.35rem;
+            padding: 1.5rem 1.15rem;
             text-align: center;
         }
 
         .stat-box strong {
             display: block;
             font-family: var(--font-heading);
-            font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+            font-size: clamp(1.5rem, 2.6vw, 2.2rem);
             font-weight: 900;
             color: var(--bacorp-orange);
-            margin-bottom: 0.35rem;
+            margin-bottom: 0.3rem;
         }
 
         .stat-box .stat-title {
             font-weight: 700;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             margin-bottom: 0.25rem;
         }
 
@@ -1035,7 +1074,8 @@
             background: rgba(255, 255, 255, 0.04);
             border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: var(--radius-xl);
-            padding: 2rem;
+            padding: 1.5rem;
+            max-width: 100%;
         }
 
         .chart-header {
@@ -1044,13 +1084,14 @@
             justify-content: space-between;
             align-items: center;
             gap: 1rem;
-            margin-bottom: 2rem;
+            margin-bottom: 1.5rem;
         }
 
         .chart-legend {
             display: flex;
-            gap: 1.25rem;
-            font-size: 0.84rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.82rem;
         }
 
         .legend-item {
@@ -1063,15 +1104,23 @@
             width: 14px;
             height: 14px;
             border-radius: 3px;
+            flex-shrink: 0;
+        }
+
+        .chart-scroll-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            padding-bottom: 0.5rem;
         }
 
         .bars-grid {
             display: grid;
-            grid-template-columns: repeat(9, 1fr);
-            gap: 0.75rem;
+            grid-template-columns: repeat(9, minmax(56px, 1fr));
+            gap: 0.65rem;
             align-items: end;
             height: 230px;
-            padding-top: 1.5rem;
+            min-width: 540px;
+            padding-top: 1.25rem;
             border-bottom: 1px solid rgba(255, 255, 255, 0.2);
         }
 
@@ -1093,7 +1142,7 @@
         }
 
         .bar-2025, .bar-2026 {
-            width: 16px;
+            width: 15px;
             border-radius: 4px 4px 0 0;
             position: relative;
             transition: height 0.6s ease;
@@ -1108,14 +1157,14 @@
         }
 
         .month-label {
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             font-weight: 700;
-            margin-top: 0.6rem;
+            margin-top: 0.55rem;
             color: var(--bacorp-gray-light);
         }
 
         .month-service-tag {
-            font-size: 0.65rem;
+            font-size: 0.64rem;
             color: #94A3B8;
         }
 
@@ -1128,40 +1177,40 @@
 
         .process-steps-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.25rem;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.15rem;
         }
 
         .step-card {
             background-color: var(--bacorp-bg-soft);
             border: 1px solid var(--bacorp-gray-light);
             border-radius: var(--radius-md);
-            padding: 1.35rem;
+            padding: 1.25rem;
             position: relative;
         }
 
         .step-num {
-            width: 34px;
-            height: 34px;
+            width: 32px;
+            height: 32px;
             border-radius: 50%;
             background-color: var(--bacorp-orange);
             color: var(--bacorp-white);
             font-family: var(--font-heading);
             font-weight: 800;
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 0.85rem;
+            margin-bottom: 0.75rem;
         }
 
         .step-card h4 {
-            font-size: 0.98rem;
-            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+            margin-bottom: 0.35rem;
         }
 
         .step-card p {
-            font-size: 0.83rem;
+            font-size: 0.82rem;
             color: var(--bacorp-gray-dark);
         }
 
@@ -1171,29 +1220,29 @@
         .footer {
             background-color: var(--bacorp-navy-dark);
             color: var(--bacorp-gray-light);
-            padding-top: 4rem;
+            padding-top: 3.5rem;
             border-top: 4px solid var(--bacorp-orange);
         }
 
         .footer-grid {
             display: grid;
             grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
-            gap: 2.25rem;
-            padding-bottom: 3rem;
+            gap: 2rem;
+            padding-bottom: 2.75rem;
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .footer-col h4 {
             color: var(--bacorp-white);
-            font-size: 0.98rem;
-            margin-bottom: 1rem;
+            font-size: 0.96rem;
+            margin-bottom: 0.9rem;
         }
 
         .footer-links {
             display: flex;
             flex-direction: column;
-            gap: 0.55rem;
-            font-size: 0.86rem;
+            gap: 0.5rem;
+            font-size: 0.85rem;
         }
 
         .footer-links a:hover {
@@ -1204,18 +1253,19 @@
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
-            margin-top: 0.9rem;
-            padding: 0.65rem 1.15rem;
+            margin-top: 0.85rem;
+            padding: 0.62rem 1.05rem;
             background-color: rgba(255, 102, 0, 0.15);
             color: #FF8533;
             border: 1.5px solid var(--bacorp-orange);
             border-radius: var(--radius-sm);
             font-family: var(--font-heading);
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             font-weight: 800;
             letter-spacing: 0.04em;
             text-transform: uppercase;
             transition: all var(--transition);
+            max-width: 100%;
         }
 
         .btn-privacy-footer:hover {
@@ -1225,12 +1275,12 @@
         }
 
         .footer-bottom {
-            padding: 1.5rem 0;
+            padding: 1.35rem 0;
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
             align-items: center;
-            gap: 1rem;
+            gap: 0.75rem;
             font-size: 0.78rem;
             color: #9CA3AF;
         }
@@ -1258,7 +1308,7 @@
             display: none;
             align-items: center;
             justify-content: center;
-            padding: 1.25rem;
+            padding: 1rem;
             opacity: 0;
             transition: opacity 0.25s ease;
         }
@@ -1295,44 +1345,45 @@
         }
 
         .privacy-modal-header {
-            padding: 1.35rem 1.75rem;
+            padding: 1.15rem 1.35rem;
             background-color: var(--bacorp-bg-soft);
             border-bottom: 1px solid var(--bacorp-gray-light);
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 1rem;
+            gap: 0.75rem;
         }
 
         .privacy-modal-header-title {
             display: flex;
             flex-direction: column;
+            min-width: 0;
         }
 
         .privacy-modal-header-title span {
             font-family: var(--font-heading);
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             font-weight: 800;
             color: var(--bacorp-orange);
             text-transform: uppercase;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.06em;
         }
 
         .privacy-modal-header-title h3 {
-            font-size: 1.15rem;
+            font-size: clamp(0.95rem, 2vw, 1.15rem);
             font-weight: 800;
             color: var(--bacorp-charcoal);
             margin-top: 0.2rem;
         }
 
         .privacy-close-btn {
-            width: 38px;
-            height: 38px;
+            width: 36px;
+            height: 36px;
             border-radius: 50%;
             background-color: var(--bacorp-white);
             border: 1.5px solid var(--bacorp-gray-light);
             color: var(--bacorp-charcoal);
-            font-size: 1.35rem;
+            font-size: 1.3rem;
             font-weight: 700;
             display: flex;
             align-items: center;
@@ -1348,28 +1399,27 @@
         }
 
         .privacy-modal-body {
-            padding: 1.85rem 2rem;
+            padding: 1.35rem 1.5rem;
             overflow-y: auto;
-            font-size: 0.92rem;
-            line-height: 1.72;
+            font-size: 0.9rem;
+            line-height: 1.68;
             color: var(--bacorp-gray-dark);
-            text-align: justify;
+            text-align: left;
         }
 
         .privacy-modal-body p {
-            margin-bottom: 1.1rem;
+            margin-bottom: 1rem;
         }
 
         .privacy-modal-body h4 {
             font-family: var(--font-heading);
-            font-size: 0.96rem;
+            font-size: 0.9rem;
             font-weight: 800;
             color: var(--bacorp-charcoal);
             background-color: var(--bacorp-orange-soft);
             border-left: 4px solid var(--bacorp-orange);
-            padding: 0.55rem 0.9rem;
-            margin: 1.5rem 0 0.85rem;
-            text-align: left;
+            padding: 0.5rem 0.8rem;
+            margin: 1.35rem 0 0.75rem;
             text-transform: uppercase;
         }
 
@@ -1381,27 +1431,30 @@
         }
 
         .privacy-modal-footer {
-            padding: 1.1rem 1.75rem;
+            padding: 1rem 1.35rem;
             background-color: var(--bacorp-bg-soft);
             border-top: 1px solid var(--bacorp-gray-light);
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
             align-items: center;
-            gap: 1rem;
+            gap: 0.75rem;
         }
 
         .privacy-modal-footer small {
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             color: var(--bacorp-gray-mid);
         }
 
+        /* ==========================================================================
+           13. BOTÓN FLOTANTE DE WHATSAPP AL LADO DERECHO (+51 937 277 222)
+           ========================================================================== */
         .whatsapp-float-btn {
             position: fixed;
-            right: 24px;
-            bottom: 24px;
-            width: 62px;
-            height: 62px;
+            right: 20px;
+            bottom: 20px;
+            width: 58px;
+            height: 58px;
             border-radius: 50%;
             background-color: var(--whatsapp-green);
             color: var(--bacorp-white);
@@ -1430,8 +1483,8 @@
         }
 
         .whatsapp-float-btn svg {
-            width: 34px;
-            height: 34px;
+            width: 32px;
+            height: 32px;
             fill: var(--bacorp-white);
             position: relative;
             z-index: 1;
@@ -1439,8 +1492,8 @@
 
         .whatsapp-tooltip {
             position: fixed;
-            right: 96px;
-            bottom: 36px;
+            right: 90px;
+            bottom: 31px;
             background-color: var(--bacorp-charcoal);
             color: var(--bacorp-white);
             font-family: var(--font-heading);
@@ -1477,63 +1530,131 @@
             }
         }
 
-        /* RESPONSIVE DESIGN */
-        @media (max-width: 1100px) {
-            .hero-grid {
-                grid-template-columns: 1fr;
-            }
-            .grid-4-cols,
-            .catalog-grid,
-            .stats-cards-grid,
-            .process-steps-grid,
-            .values-strip-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            .mv-grid,
-            .grid-3-cols {
-                grid-template-columns: 1fr;
-            }
+        /* ==========================================================================
+           14. RESPONSIVE DESIGN (TABLETS Y CELULARES)
+           ========================================================================== */
+        @media (max-width: 1180px) {
             .bacorp-brand-divider,
             .bacorp-brand-slogan {
                 display: none;
             }
+            .nav-links {
+                gap: 0.75rem;
+            }
+            .nav-link {
+                font-size: 0.78rem;
+            }
         }
 
-        @media (max-width: 900px) {
+        @media (max-width: 1050px) {
             .menu-toggle {
                 display: flex;
             }
+
             .nav-menu {
                 position: fixed;
                 top: var(--navbar-height);
                 left: 0;
                 width: 100%;
+                max-width: 100vw;
+                max-height: calc(100vh - var(--navbar-height));
+                overflow-y: auto;
                 background-color: var(--bacorp-white);
                 flex-direction: column;
                 align-items: stretch;
-                padding: 1.5rem;
+                gap: 1.15rem;
+                padding: 1.35rem 1.25rem 1.75rem;
                 border-bottom: 3px solid var(--bacorp-orange);
                 box-shadow: var(--shadow-lg);
-                transform: translateY(-140%);
+                transform: translateY(-120%);
                 opacity: 0;
                 pointer-events: none;
-                transition: all 0.3s ease;
+                transition: transform 0.28s ease, opacity 0.28s ease;
+                z-index: 999;
             }
+
             .nav-menu.open {
                 transform: translateY(0);
                 opacity: 1;
                 pointer-events: auto;
             }
+
             .nav-links {
                 flex-direction: column;
                 align-items: flex-start;
+                gap: 0.75rem;
+                width: 100%;
             }
+
+            .nav-link {
+                font-size: 0.95rem;
+                padding: 0.3rem 0;
+                width: 100%;
+            }
+
+            .nav-actions {
+                flex-direction: column;
+                align-items: stretch;
+                width: 100%;
+                gap: 0.65rem;
+            }
+
+            .cart-trigger-btn,
+            .nav-actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 1.5rem;
+            }
+
+            .grid-4-cols,
+            .catalog-grid,
+            .stats-cards-grid,
+            .process-steps-grid,
+            .values-strip-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .mv-grid,
+            .grid-3-cols,
             .footer-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
             }
-            .bars-grid {
-                overflow-x: auto;
-                min-width: 580px;
+        }
+
+        @media (max-width: 768px) {
+            .topbar {
+                display: none;
+            }
+
+            :root {
+                --navbar-height: 70px;
+            }
+
+            .section-padding,
+            .division-section {
+                padding: 3.25rem 0;
+            }
+
+            .hero {
+                padding: 2.75rem 0 3.25rem;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .hero-actions .btn {
+                width: 100%;
+            }
+
+            .bacorp-gear-svg {
+                width: 34px;
+                height: 34px;
             }
         }
 
@@ -1543,24 +1664,34 @@
             .stats-cards-grid,
             .process-steps-grid,
             .values-strip-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
+                gap: 1rem;
             }
-            .topbar {
-                display: none;
+
+            .container {
+                padding: 0 1rem;
             }
-            .privacy-modal-body {
-                padding: 1.25rem;
+
+            .mv-card,
+            .unit-card,
+            .step-card,
+            .stat-box,
+            .chart-card {
+                padding: 1.2rem;
             }
+
             .whatsapp-float-btn {
                 right: 16px;
                 bottom: 16px;
-                width: 56px;
-                height: 56px;
+                width: 54px;
+                height: 54px;
             }
+
             .whatsapp-float-btn svg {
-                width: 30px;
-                height: 30px;
+                width: 29px;
+                height: 29px;
             }
+
             .whatsapp-tooltip {
                 display: none;
             }
@@ -1601,7 +1732,6 @@
                         <span class="bacorp-wordmark-main">BACORP</span>
                         <span class="bacorp-wordmark-sub">SERVICIOS GENERALES S.A.C.</span>
                     </div>
-                    <!-- Isotipo Oficial: Engranaje Gris Oscuro + Brújula Bicolor (Gris/Naranja #FF6600) -->
                     <svg class="bacorp-gear-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isotipo Engranaje y Brújula BACORP">
                         <g fill="#4D4D4D">
                             <rect x="42" y="4" width="16" height="92" rx="3"/>
@@ -1628,14 +1758,14 @@
             </a>
 
             <!-- Botón Menú Móvil -->
-            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
             </button>
 
             <!-- Enlaces de Navegación -->
-            <nav class="nav-menu" id="nav-menu">
+            <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal">
                 <ul class="nav-links">
                     <li><a href="#inicio" class="nav-link active">Inicio</a></li>
                     <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
@@ -1654,7 +1784,7 @@
                         <span>Cotizador</span>
                         <span class="cart-count-badge" id="nav-cart-count">0</span>
                     </a>
-                    <a href="#catalogo" class="btn btn-orange" style="padding: 0.65rem 1.15rem; font-size: 0.82rem;">
+                    <a href="#catalogo" class="btn btn-orange" style="padding: 0.62rem 1.05rem; font-size: 0.8rem;">
                         Solicitar Cotización
                     </a>
                 </div>
@@ -1704,7 +1834,7 @@
                 <div class="values-strip-grid">
                     <div class="value-graphic-item">
                         <div class="value-graphic-icon">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                 <circle cx="12" cy="12" r="3"></circle>
                                 <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
                             </svg>
@@ -1717,7 +1847,7 @@
 
                     <div class="value-graphic-item">
                         <div class="value-graphic-icon">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                 <circle cx="12" cy="12" r="10"></circle>
                                 <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
                             </svg>
@@ -1730,7 +1860,7 @@
 
                     <div class="value-graphic-item">
                         <div class="value-graphic-icon">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                 <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
                                 <circle cx="9" cy="7" r="4"></circle>
                                 <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
@@ -1745,7 +1875,7 @@
 
                     <div class="value-graphic-item">
                         <div class="value-graphic-icon">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                 <polyline points="13 17 18 12 13 7"></polyline>
                                 <polyline points="6 17 11 12 6 7"></polyline>
                             </svg>
@@ -1803,7 +1933,7 @@
         <section class="division-section division-business" id="linea-business">
             <div class="container">
                 <div class="division-banner">
-                    <div>
+                    <div style="min-width: 0; flex: 1 1 320px;">
                         <span class="section-tag tag-orange">Sub-marca 01 • BACORP Flotas (B2G / B2B)</span>
                         <h2 class="section-title">BACORP DUAL | BUSINESS: Vehículos y Equipos Especializados</h2>
                         <p class="section-subtitle" style="max-width: 700px;">
@@ -1820,7 +1950,7 @@
                     <article class="unit-card">
                         <div>
                             <div class="unit-icon">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                     <rect x="1" y="3" width="15" height="13"></rect>
                                     <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
                                     <circle cx="5.5" cy="18.5" r="2.5"></circle>
@@ -1840,7 +1970,7 @@
                     <article class="unit-card">
                         <div>
                             <div class="unit-icon">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                     <circle cx="12" cy="12" r="10"></circle>
                                     <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
                                 </svg>
@@ -1858,7 +1988,7 @@
                     <article class="unit-card">
                         <div>
                             <div class="unit-icon">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                     <path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"></path>
                                     <circle cx="6.5" cy="16.5" r="2.5"></circle>
                                     <circle cx="16.5" cy="16.5" r="2.5"></circle>
@@ -1877,7 +2007,7 @@
                     <article class="unit-card">
                         <div>
                             <div class="unit-icon">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                     <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
                                 </svg>
                             </div>
@@ -1900,7 +2030,7 @@
         <section class="division-section division-kpop" id="linea-kpop">
             <div class="container">
                 <div class="division-banner">
-                    <div>
+                    <div style="min-width: 0; flex: 1 1 320px;">
                         <span class="section-tag tag-kpop">Sub-marca 02 • BACORP Eventos &amp; Feria KPOP 2F</span>
                         <h2 class="section-title">BACORP DUAL | K-POP: Alquiler de Módulos para Eventos</h2>
                         <p class="section-subtitle" style="max-width: 720px;">
@@ -1917,7 +2047,7 @@
                     <article class="unit-card kpop-card">
                         <div>
                             <div class="unit-icon">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                     <path d="M3 21h18"></path>
                                     <path d="M5 21V7l7-4 7 4v14"></path>
                                 </svg>
@@ -1936,7 +2066,7 @@
                     <article class="unit-card kpop-card" style="border-color: var(--bacorp-orange);">
                         <div>
                             <div class="unit-icon">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                     <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
                                     <line x1="8" y1="21" x2="16" y2="21"></line>
                                     <line x1="12" y1="17" x2="12" y2="21"></line>
@@ -1956,7 +2086,7 @@
                     <article class="unit-card kpop-card">
                         <div>
                             <div class="unit-icon">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                                     <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                                 </svg>
                             </div>
@@ -2197,7 +2327,7 @@
                 <div class="chart-card">
                     <div class="chart-header">
                         <div>
-                            <h3 style="color: #FFFFFF; font-size: 1.2rem;">Cuadro de Comparación Mensual de Ventas 2025 – 2026 (En Soles S/)</h3>
+                            <h3 style="color: #FFFFFF; font-size: 1.15rem;">Cuadro de Comparación Mensual de Ventas 2025 – 2026 (En Soles S/)</h3>
                             <p style="font-size: 0.82rem; color: #CBD5E1;">Ene-Abr: Alquiler de Módulos KPOP 2F | May-Set: BACORP Licitaciones Públicas</p>
                         </div>
                         <div class="chart-legend">
@@ -2206,78 +2336,80 @@
                         </div>
                     </div>
 
-                    <div class="bars-grid">
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 12%;" title="Ene 2025: S/ 9,170"></div>
-                                <div class="bar-2026" style="height: 14%;" title="Ene 2026: S/ 10,169 (+10.89%)"></div>
+                    <div class="chart-scroll-wrapper">
+                        <div class="bars-grid">
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 12%;" title="Ene 2025: S/ 9,170"></div>
+                                    <div class="bar-2026" style="height: 14%;" title="Ene 2026: S/ 10,169 (+10.89%)"></div>
+                                </div>
+                                <span class="month-label">Enero</span>
+                                <span class="month-service-tag">KPOP 2F</span>
                             </div>
-                            <span class="month-label">Enero</span>
-                            <span class="month-service-tag">KPOP 2F</span>
-                        </div>
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 8%;" title="Feb 2025: S/ 4,589"></div>
-                                <div class="bar-2026" style="height: 2%;" title="Feb 2026: S/ 0"></div>
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 8%;" title="Feb 2025: S/ 4,589"></div>
+                                    <div class="bar-2026" style="height: 2%;" title="Feb 2026: S/ 0"></div>
+                                </div>
+                                <span class="month-label">Febrero</span>
+                                <span class="month-service-tag">KPOP 2F</span>
                             </div>
-                            <span class="month-label">Febrero</span>
-                            <span class="month-service-tag">KPOP 2F</span>
-                        </div>
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 2%;" title="Mar 2025: S/ 0"></div>
-                                <div class="bar-2026" style="height: 8%;" title="Mar 2026: S/ 4,092"></div>
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 2%;" title="Mar 2025: S/ 0"></div>
+                                    <div class="bar-2026" style="height: 8%;" title="Mar 2026: S/ 4,092"></div>
+                                </div>
+                                <span class="month-label">Marzo</span>
+                                <span class="month-service-tag">KPOP 2F</span>
                             </div>
-                            <span class="month-label">Marzo</span>
-                            <span class="month-service-tag">KPOP 2F</span>
-                        </div>
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 10%;" title="Abr 2025: S/ 7,871"></div>
-                                <div class="bar-2026" style="height: 2%;" title="Abr 2026: S/ 0"></div>
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 10%;" title="Abr 2025: S/ 7,871"></div>
+                                    <div class="bar-2026" style="height: 2%;" title="Abr 2026: S/ 0"></div>
+                                </div>
+                                <span class="month-label">Abril</span>
+                                <span class="month-service-tag">KPOP 2F</span>
                             </div>
-                            <span class="month-label">Abril</span>
-                            <span class="month-service-tag">KPOP 2F</span>
-                        </div>
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 68%;" title="May 2025: S/ 156,872"></div>
-                                <div class="bar-2026" style="height: 94%;" title="May 2026: S/ 216,525 (+38.03%)"></div>
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 68%;" title="May 2025: S/ 156,872"></div>
+                                    <div class="bar-2026" style="height: 94%;" title="May 2026: S/ 216,525 (+38.03%)"></div>
+                                </div>
+                                <span class="month-label">Mayo</span>
+                                <span class="month-service-tag">Licitaciones</span>
                             </div>
-                            <span class="month-label">Mayo</span>
-                            <span class="month-service-tag">Licitaciones</span>
-                        </div>
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 77%;" title="Jun 2025: S/ 178,012"></div>
-                                <div class="bar-2026" style="height: 94%;" title="Jun 2026: S/ 215,678 (+21.16%)"></div>
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 77%;" title="Jun 2025: S/ 178,012"></div>
+                                    <div class="bar-2026" style="height: 94%;" title="Jun 2026: S/ 215,678 (+21.16%)"></div>
+                                </div>
+                                <span class="month-label">Junio</span>
+                                <span class="month-service-tag">Licitaciones</span>
                             </div>
-                            <span class="month-label">Junio</span>
-                            <span class="month-service-tag">Licitaciones</span>
-                        </div>
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 73%;" title="Jul 2025: S/ 167,190"></div>
-                                <div class="bar-2026" style="height: 89%;" title="Jul 2026: S/ 203,428 (+21.67%)"></div>
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 73%;" title="Jul 2025: S/ 167,190"></div>
+                                    <div class="bar-2026" style="height: 89%;" title="Jul 2026: S/ 203,428 (+21.67%)"></div>
+                                </div>
+                                <span class="month-label">Julio</span>
+                                <span class="month-service-tag">Licitaciones</span>
                             </div>
-                            <span class="month-label">Julio</span>
-                            <span class="month-service-tag">Licitaciones</span>
-                        </div>
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 74%;" title="Ago 2025: S/ 168,526"></div>
-                                <div class="bar-2026" style="height: 100%;" title="Ago 2026: S/ 227,187 (+34.81%)"></div>
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 74%;" title="Ago 2025: S/ 168,526"></div>
+                                    <div class="bar-2026" style="height: 100%;" title="Ago 2026: S/ 227,187 (+34.81%)"></div>
+                                </div>
+                                <span class="month-label">Agosto</span>
+                                <span class="month-service-tag">Licitaciones</span>
                             </div>
-                            <span class="month-label">Agosto</span>
-                            <span class="month-service-tag">Licitaciones</span>
-                        </div>
-                        <div class="month-col">
-                            <div class="bar-pair">
-                                <div class="bar-2025" style="height: 2%;" title="Set 2025: S/ 0"></div>
-                                <div class="bar-2026" style="height: 95%;" title="Set 2026: S/ 217,549"></div>
+                            <div class="month-col">
+                                <div class="bar-pair">
+                                    <div class="bar-2025" style="height: 2%;" title="Set 2025: S/ 0"></div>
+                                    <div class="bar-2026" style="height: 95%;" title="Set 2026: S/ 217,549"></div>
+                                </div>
+                                <span class="month-label">Setiembre</span>
+                                <span class="month-service-tag">Licitaciones</span>
                             </div>
-                            <span class="month-label">Setiembre</span>
-                            <span class="month-service-tag">Licitaciones</span>
                         </div>
                     </div>
                 </div>
@@ -2350,7 +2482,6 @@
                     <p style="font-size: 0.8rem; color: #FFF;">
                         <strong>RUC 20608555146 • ISO 14001 &amp; ISO 37001</strong>
                     </p>
-                    <!-- Botón Destacado de Política de Privacidad -->
                     <button type="button" class="btn-privacy-footer open-privacy-modal" id="btn-politica-privacidad">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
@@ -2385,7 +2516,7 @@
                     <ul class="footer-links">
                         <li>📍 Cal. César Vallejo Nro. 474, Urb. La Universal 2da Etapa, Santa Anita - Lima</li>
                         <li>👤 Gerente General: Bill Ángel Achahui Cortés</li>
-                        <li>📞 WhatsApp: <a href="https://wa.me/51935467165?text=Hola%20BACORP%20Servicios%20Generales%20S.A.C.%2C%20deseo%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer">+51 935 467 165</a></li>
+                        <li>📞 WhatsApp: <a href="https://wa.me/51937277222?text=Hola%20BACORP%20Servicios%20Generales%20S.A.C.%2C%20deseo%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer">+51 937 277 222</a></li>
                         <li>✉️ ventas@bacorp.com.pe</li>
                         <li>🔒 privacidad@bacorp.com.pe</li>
                         <li>📱 Instagram: @bacorp_Oficial</li>
@@ -2486,22 +2617,21 @@
         </div>
     </div>
 
-
-    <a href="https://wa.me/51935467165?text=Hola%20BACORP%20Servicios%20Generales%20S.A.C.%2C%20deseo%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n."
+    <!-- ==========================================================================
+         13. BOTÓN FLOTANTE DE WHATSAPP AL LADO DERECHO (+51 937 277 222)
+         ========================================================================== -->
+    <a href="https://wa.me/51937277222?text=Hola%20BACORP%20Servicios%20Generales%20S.A.C.%2C%20deseo%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n."
        class="whatsapp-float-btn"
        id="whatsapp-float-btn"
        target="_blank"
        rel="noopener noreferrer"
-       aria-label="Chatear por WhatsApp con BACORP al +51 935 467 165">
+       aria-label="Chatear por WhatsApp con BACORP al 937 277 222">
         <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16.004c0 2.354.614 4.652 1.78 6.678L2.56 29.333l6.835-1.792a13.27 13.27 0 0 0 6.609 1.763h.006c7.363 0 13.323-5.973 13.323-13.336 0-3.562-1.387-6.911-3.906-9.43-2.52-2.519-5.868-3.905-9.419-3.905zm7.835 18.926c-.327.92-1.894 1.758-2.646 1.871-.676.102-1.531.145-2.467-.152-.568-.18-1.298-.421-2.238-.825-3.939-1.701-6.512-5.673-6.709-5.935-.197-.262-1.608-2.138-1.608-4.078 0-1.94 1.016-2.893 1.377-3.287.36-.393.787-.492 1.049-.492.262 0 .524.003.753.014.242.011.566-.092.886.676.327.786 1.114 2.712 1.212 2.909.098.197.164.426.033.688-.131.262-.197.426-.393.655-.197.23-.414.513-.59.688-.197.197-.402.411-.173.804.229.393 1.019 1.681 2.188 2.723 1.503 1.34 2.771 1.755 3.164 1.952.393.197.623.164.852-.098.23-.262.983-1.146 1.245-1.54.262-.393.524-.328.885-.197.361.131 2.293 1.081 2.686 1.278.393.197.655.295.754.459.098.164.098.95-.229 1.87z"/>
         </svg>
     </a>
-    <span class="whatsapp-tooltip" aria-hidden="true">WhatsApp BACORP • +51 935 467 165</span>
+    <span class="whatsapp-tooltip" aria-hidden="true">WhatsApp BACORP • 937 277 222</span>
 
-    <!-- ==========================================================================
-         JAVASCRIPT VANILLA: MENÚ, FILTRO CATÁLOGO, CARRITO B2B, PROCESOS, MODAL PRIVACIDAD Y WHATSAPP
-         ========================================================================== -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             /* 1. Menú Hamburguesa y Scroll-Spy */
@@ -2511,16 +2641,26 @@
             const navLinks = document.querySelectorAll('.nav-link');
             const sections = document.querySelectorAll('section[id]');
 
+            function closeMobileMenu() {
+                navMenu.classList.remove('open');
+                menuToggle.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            }
+
             menuToggle.addEventListener('click', () => {
-                navMenu.classList.toggle('open');
-                menuToggle.classList.toggle('active');
+                const isOpen = navMenu.classList.toggle('open');
+                menuToggle.classList.toggle('active', isOpen);
+                menuToggle.setAttribute('aria-expanded', String(isOpen));
             });
 
             navMenu.querySelectorAll('a').forEach(link => {
-                link.addEventListener('click', () => {
-                    navMenu.classList.remove('open');
-                    menuToggle.classList.remove('active');
-                });
+                link.addEventListener('click', closeMobileMenu);
+            });
+
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 1050) {
+                    closeMobileMenu();
+                }
             });
 
             window.addEventListener('scroll', () => {
@@ -2577,11 +2717,12 @@
                 stepsLic.style.display = 'none';
             });
 
+            /* 4. Carrito de Cotización en el Catálogo + Sincronización con WhatsApp (937277222) */
             let quoteCart = [];
             const navCartCount = document.getElementById('nav-cart-count');
             const addQuoteButtons = document.querySelectorAll('.add-quote-btn');
             const waFloatBtn = document.getElementById('whatsapp-float-btn');
-            const waPhone = '51935467165';
+            const waPhone = '51937277222';
 
             function updateWhatsAppLink() {
                 let message = 'Hola BACORP Servicios Generales S.A.C., deseo solicitar información y cotización.';
@@ -2618,6 +2759,7 @@
             const acceptPrivacyBtn = document.getElementById('accept-privacy-modal');
 
             function openPrivacyModal() {
+                closeMobileMenu();
                 privacyModal.classList.add('open');
                 document.body.style.overflow = 'hidden';
             }
